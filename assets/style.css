@@ -518,3 +518,38 @@ table.data,.results-table{border-radius:0}
  .hero:not(.home-hero) h1{font-size:34px}
 }
 @media(prefers-reduced-motion:reduce){.home-hero .hero10 h1{animation:none}}
+
+/* Rectangular download buttons + Calculators dropdown UI fix (2026-12-22).
+   Download buttons keep dark forest premium style + PDF/Excel logos,
+   now rectangular 4px like the Hero 10 brand system, all pages. */
+.btn.download-btn{border-radius:4px}
+@media(max-width:900px){.btn.download-btn{border-radius:4px}}
+/* Dropdown: visible chevron, readable dark links on white menu
+   (nav.main a light colour was winning over .drop-menu a), proper
+   offset/shadow/hover/focus states, rectangular corners. */
+nav.main .dropdown{position:relative;display:inline-flex;align-items:center}
+nav.main .drop-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 2px;cursor:pointer;background:none;border:0}
+nav.main .drop-btn::after{content:"";width:8px;height:8px;flex:0 0 auto;
+ border-right:2px solid #9fe870;border-bottom:2px solid #9fe870;
+ transform:rotate(45deg) translateY(-2px);transition:transform .18s ease}
+nav.main .dropdown:hover .drop-btn::after,
+nav.main .dropdown:focus-within .drop-btn::after,
+nav.main .dropdown.open .drop-btn::after{transform:rotate(225deg) translateY(-1px)}
+nav.main .drop-btn:focus-visible{outline:3px solid rgba(159,232,112,.65);outline-offset:3px;border-radius:4px}
+nav.main .drop-menu{display:none;position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%);
+ z-index:60;min-width:330px;padding:8px;background:#fff;border:1px solid #d7e4d7;border-radius:4px;
+ box-shadow:0 24px 50px rgba(8,34,16,.28)}
+nav.main .drop-menu::before{content:"";position:absolute;left:0;right:0;top:-15px;height:15px}
+nav.main .dropdown:hover .drop-menu,
+nav.main .dropdown:focus-within .drop-menu,
+nav.main .dropdown.open .drop-menu{display:block}
+nav.main .drop-menu a{display:flex;align-items:center;min-height:46px;padding:10px 14px;
+ color:#163300;font:600 15px/1.35 Inter,sans-serif;border-radius:4px;text-decoration:none;white-space:nowrap}
+nav.main .drop-menu a:hover,nav.main .drop-menu a:focus-visible{background:#eef7e8;color:#163300;text-decoration:none}
+nav.main .drop-menu a:focus-visible{outline:3px solid rgba(47,107,58,.35);outline-offset:-3px}
+@media(max-width:1100px){nav.main .drop-menu{left:0;transform:none}}
+@media(prefers-reduced-motion:reduce){nav.main .drop-btn::after{transition:none}}
+
+/* Header less transparent (2026-12-22): solid dark bar on homepage too */
+.home-hero header.site{background:#0a260e}
+header.site{background:#0a260e}
