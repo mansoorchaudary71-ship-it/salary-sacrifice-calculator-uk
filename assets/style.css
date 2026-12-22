@@ -472,7 +472,7 @@ table.data,.results-table{border-radius:0}
  background:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Senior_couple_at_home_checking_finance_on_credit_card_from_above.jpg/960px-Senior_couple_at_home_checking_finance_on_credit_card_from_above.jpg") center 42%/cover no-repeat;
  filter:blur(4px)}
 .home-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(8,34,16,.58)}
-.home-hero header.site{background:rgba(10,38,14,.94)}
+.home-hero header.site{background:rgba(10,38,14,.30)}
 .hero10-wrap{max-width:1488px;padding:0 56px}
 .hero10{text-align:center;padding-top:64px}
 .home-hero .hero10 h1{max-width:none;margin-left:auto;margin-right:auto;text-align:center;font-size:68px;line-height:1.12;letter-spacing:-.02em;font-weight:800;color:#fff;margin:0;animation:none}
@@ -552,5 +552,5 @@ nav.main .drop-menu a:focus-visible{outline:3px solid rgba(47,107,58,.35);outlin
 
 /* Header less solid / more transparent (2026-12-22): glass bar,
    photo shows through on homepage; blur keeps nav readable. */
-header.site{background:rgba(10,38,14,.68);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.14)}
-.home-hero header.site{background:rgba(10,38,14,.52);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.16)}
+header.site{background:rgba(10,38,14,.42);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.14)}
+.home-hero header.site{background:rgba(10,38,14,.30);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.16)}
