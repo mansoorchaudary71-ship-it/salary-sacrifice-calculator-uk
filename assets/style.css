@@ -336,3 +336,6 @@ h1,h2,h3{font-weight:800}
 .cookie-accept{background:#9fe870;color:#163300;border:1px solid #9fe870}
 .cookie-reject{background:transparent;color:#eef7e8;border:1px solid rgba(238,247,232,.55)}
 @media(max-width:620px){.cookie-banner{flex-direction:column;align-items:stretch}.cookie-btns button{flex:1}}
+
+/* table-highlight-you-save: highlighted rows match hero You save row */
+.results-table tr.strong th,.results-table tr.strong td,table.data th{background:#eef6f3}
