@@ -554,3 +554,25 @@ nav.main .drop-menu a:focus-visible{outline:3px solid rgba(47,107,58,.35);outlin
    photo shows through on homepage; blur keeps nav readable. */
 header.site{background:rgba(10,38,14,.22);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:0;box-shadow:none}
 .home-hero header.site{background:rgba(10,38,14,.15);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:0;box-shadow:none}
+
+/* Mobile header fix (2026-12-22): Calculators/Contact were overflowing
+   off-screen because the later dropdown rule re-showed the dropdown at
+   <=760px while header stayed nowrap. Two-row header: logo row, then a
+   full-width nav row with every button visible and inside the screen. */
+@media(max-width:760px){
+ .header-in{flex-wrap:wrap;min-height:0;padding:14px 18px 12px;gap:8px 10px}
+ .logo{min-width:0;flex:1 1 auto}
+ nav.main{flex:1 1 100%;width:100%;margin-left:0;gap:10px;justify-content:space-between;flex-wrap:nowrap}
+ nav.main a:not(.cta){display:inline-flex;align-items:center}
+ nav.main .dropdown{display:inline-flex}
+ nav.main a,nav.main .drop-btn{font-size:14px;min-height:44px;padding:6px 0;white-space:nowrap}
+ nav.main a.cta{min-width:0;min-height:44px;padding:0 14px;font-size:14px;white-space:nowrap}
+ nav.main .drop-menu{left:0;transform:none;min-width:min(330px,calc(100vw - 36px));max-width:calc(100vw - 36px)}
+ nav.main .drop-menu a{white-space:normal}
+}
+@media(max-width:380px){
+ .logo{font-size:15px;gap:8px}.logo .logo-mark{width:34px;height:34px}
+ nav.main{gap:6px}
+ nav.main a,nav.main .drop-btn{font-size:13px}
+ nav.main a.cta{padding:0 10px;font-size:13px}
+}
