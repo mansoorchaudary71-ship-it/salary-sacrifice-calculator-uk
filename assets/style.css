@@ -310,3 +310,7 @@ h1,h2,h3{font-weight:800}
 .footer-col a:hover{color:#9fe870}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;color:#c8dcc0;font-size:14px;line-height:1.6}
 @media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:26px}}
+
+.photo-credits{font-size:12px;line-height:1.6;color:#718078;margin:4px 0 22px}
+.photo-credits a{color:#2f6b3a}
+@media(max-width:620px){.pay-grid{grid-template-columns:minmax(0,1fr)!important;gap:16px}.pay-card{min-width:0}.pay-photo{height:170px}.pay-amount b{font-size:28px}.pay-body{padding:20px}.pay-btns{gap:10px}.pay-btn{padding:13px 6px}}
