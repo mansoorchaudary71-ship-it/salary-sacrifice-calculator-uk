@@ -435,3 +435,10 @@ table,th,td,input,select,.results-table td,.results-table th,.stats b,
   .btn.download-btn:hover,.btn.download-btn:active{transform:none}
 }
 .btn.download-btn>span:last-child{white-space:nowrap;min-width:0}
+
+/* Very thin table horizontal lines, all pages (2026-12-22 user request):
+   hairline 0.5px in a pale tint instead of 1px solid --line. */
+.results-table th,.results-table td{border-bottom:.5px solid #dde6dd}
+table.data th,table.data td{border-top:.5px solid #dde6dd;border-bottom:.5px solid #dde6dd}
+.hero-row{border-bottom:.5px solid #e3eae4}
+@media print{.report-table th,.report-table td{border-bottom:.5px solid #e2eae2}}
