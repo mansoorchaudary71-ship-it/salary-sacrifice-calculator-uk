@@ -550,6 +550,7 @@ nav.main .drop-menu a:focus-visible{outline:3px solid rgba(47,107,58,.35);outlin
 @media(max-width:1100px){nav.main .drop-menu{left:0;transform:none}}
 @media(prefers-reduced-motion:reduce){nav.main .drop-btn::after{transition:none}}
 
-/* Header less transparent (2026-12-22): solid dark bar on homepage too */
-.home-hero header.site{background:#0a260e}
-header.site{background:#0a260e}
+/* Header less solid / more transparent (2026-12-22): glass bar,
+   photo shows through on homepage; blur keeps nav readable. */
+header.site{background:rgba(10,38,14,.68);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.14)}
+.home-hero header.site{background:rgba(10,38,14,.52);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.16)}
