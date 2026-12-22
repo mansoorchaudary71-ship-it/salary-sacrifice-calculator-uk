@@ -181,17 +181,28 @@
   });
 })(typeof window !== "undefined" ? window : this);
 
-/* Dropdown (click + hover + mobile), Excel report, PDF/print report */
+/* Dropdown (click/tap toggle), Excel report, PDF/print report */
 (function(){
   if(typeof document==="undefined")return;
   document.querySelectorAll(".dropdown").forEach(function(dd){
     var btn=dd.querySelector(".drop-btn");
-    btn.addEventListener("click",function(){
-      var open=dd.classList.toggle("open");
+    if(!btn)return;
+    function setOpen(open){
+      dd.classList.toggle("open",open);
       btn.setAttribute("aria-expanded",open?"true":"false");
+    }
+    btn.addEventListener("click",function(){
+      setOpen(!dd.classList.contains("open"));
     });
-    document.addEventListener("click",function(e){if(!dd.contains(e.target)){dd.classList.remove("open");btn.setAttribute("aria-expanded","false");}});
-    dd.addEventListener("keydown",function(e){if(e.key==="Escape"){dd.classList.remove("open");btn.setAttribute("aria-expanded","false");btn.focus();}});
+    dd.querySelectorAll(".drop-menu a").forEach(function(link){
+      link.addEventListener("click",function(){setOpen(false);});
+    });
+    document.addEventListener("click",function(e){
+      if(!dd.contains(e.target))setOpen(false);
+    });
+    dd.addEventListener("keydown",function(e){
+      if(e.key==="Escape"){setOpen(false);btn.focus();}
+    });
   });
 
   var names={general:"Salary sacrifice",pension:"Pension salary sacrifice",ev:"Electric car salary sacrifice",

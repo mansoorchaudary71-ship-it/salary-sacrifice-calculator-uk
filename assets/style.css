@@ -82,7 +82,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-off
 .drop-btn::after{content:" ▾";color:var(--teal-dark)}
 .drop-menu{display:none;position:absolute;top:100%;left:0;z-index:20;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);min-width:300px;padding:8px}
 .drop-menu a{display:flex;padding:10px 12px;min-height:44px;align-items:center}
-.dropdown:hover .drop-menu,.dropdown:focus-within .drop-menu,.dropdown.open .drop-menu{display:block}
+.dropdown.open .drop-menu{display:block}
 @media(max-width:640px){.drop-menu{position:static;border:0;padding:0 0 0 16px;min-width:0}.dropdown{flex-direction:column;align-items:flex-start}}
 @media print{header.site,footer.site,.hero-cta,.export-row,form.calc{display:none}}
 
@@ -532,16 +532,12 @@ nav.main .drop-btn{display:inline-flex;align-items:center;gap:7px;min-height:44p
 nav.main .drop-btn::after{content:"";width:8px;height:8px;flex:0 0 auto;
  border-right:2px solid #9fe870;border-bottom:2px solid #9fe870;
  transform:rotate(45deg) translateY(-2px);transition:transform .18s ease}
-nav.main .dropdown:hover .drop-btn::after,
-nav.main .dropdown:focus-within .drop-btn::after,
 nav.main .dropdown.open .drop-btn::after{transform:rotate(225deg) translateY(-1px)}
 nav.main .drop-btn:focus-visible{outline:3px solid rgba(159,232,112,.65);outline-offset:3px;border-radius:4px}
 nav.main .drop-menu{display:none;position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%);
  z-index:60;min-width:330px;padding:8px;background:#fff;border:1px solid #d7e4d7;border-radius:4px;
  box-shadow:0 24px 50px rgba(8,34,16,.28)}
 nav.main .drop-menu::before{content:"";position:absolute;left:0;right:0;top:-15px;height:15px}
-nav.main .dropdown:hover .drop-menu,
-nav.main .dropdown:focus-within .drop-menu,
 nav.main .dropdown.open .drop-menu{display:block}
 nav.main .drop-menu a{display:flex;align-items:center;min-height:46px;padding:10px 14px;
  color:#163300;font:600 15px/1.35 Inter,sans-serif;border-radius:4px;text-decoration:none;white-space:nowrap}
@@ -576,3 +572,9 @@ header.site{background:rgba(10,38,14,.22);backdrop-filter:blur(14px) saturate(14
  nav.main a,nav.main .drop-btn{font-size:13px}
  nav.main a.cta{padding:0 10px;font-size:13px}
 }
+
+
+/* Header dropdown toggle fix (2026-12-22): the menu is controlled
+   only by the .open class from the Calculators button. Hover and
+   focus-within no longer keep it open, so a second tap/click closes
+   it on mobile and desktop. About/Guides removed from header. */
