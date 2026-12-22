@@ -314,3 +314,16 @@ h1,h2,h3{font-weight:800}
 .photo-credits{font-size:12px;line-height:1.6;color:#718078;margin:4px 0 22px}
 .photo-credits a{color:#2f6b3a}
 @media(max-width:620px){.pay-grid{grid-template-columns:minmax(0,1fr)!important;gap:16px}.pay-card{min-width:0}.pay-photo{height:170px}.pay-amount b{font-size:28px}.pay-body{padding:20px}.pay-btns{gap:10px}.pay-btn{padding:13px 6px}}
+
+/* FAQ — PakPortal style: left heading, white accordion cards, outlined + */
+.faq-head{text-align:left;max-width:none;margin:0 0 16px}
+.faq-kicker{display:none}
+.faq-head h2{font:700 26px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+.faq-head p{font-size:15px}
+.faq-list{max-width:none;gap:12px}
+.faq-list details{border-radius:16px;box-shadow:none}
+.faq-list summary{padding:14px 20px;font:600 15px Inter,sans-serif;color:#14201a}
+.faq-list summary:after{width:28px;height:28px;background:#f5f7f5;border:1px solid #d8e2da;color:#2f6b3a;font:400 20px Inter,sans-serif}
+.faq-list details[open] summary:after{background:#eef7e8;border-color:#2f6b3a;transform:rotate(45deg)}
+.faq-list details p{padding:0 20px 20px;font-size:15px;line-height:1.65}
+@media(max-width:620px){.faq-head h2{font-size:23px}.faq-list summary{font-size:15px;padding:13px 16px}.faq-list details p{padding:0 16px 18px}}
