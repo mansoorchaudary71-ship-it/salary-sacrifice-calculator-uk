@@ -3,14 +3,14 @@
 Static HTML/CSS/JS site, built 22 December 2026. Repo: github.com/mansoorchaudary71-ship-it/salary-sacrifice-calculator-uk. No domain bought yet; GitHub Pages preview until domain launch.
 Verified niche (per brief): UK salary sacrifice calculator cluster, 20K volume, KD 6, CPS 1.58, lowest DR 0.
 
-## Pages (11)
+## Pages (12)
 - `/` hub calculator (£45,000 / £3,600 default)
 - `/pension-salary-sacrifice-calculator/` (£65,000 / £6,000, April 2029 £2,000 NI cap)
 - `/ev-salary-sacrifice-calculator/` (£50,000, £500/mo, £40,000 list, 4% BiK 2026/27)
 - `/nhs-salary-sacrifice-calculator/` (£38,000, £400/mo, pensionable-pay + 1/54 CARE warning)
 - `/cycle-to-work-calculator/` (£35,000, £1,200 package, 12 months)
 - `/childcare-salary-sacrifice/` (vouchers closed to new applicants since 4 Oct 2018; vs Tax-Free Childcare)
-- `/about/` `/privacy/` `/terms/` `/contact/` `404.html` `sitemap.xml` `robots.txt`
+- `/about/` `/privacy/` `/cookie-policy/` `/terms/` `/contact/` `404.html` `sitemap.xml` `robots.txt`
 - Assets: `assets/style.css`, `assets/calc.js`, `assets/logo.svg` (Logo 5 Pension Sprout, selected 2026-12-22; header/footer lockup), `assets/favicon.svg` (same mark), `assets/og-image.png` (1200×630, regenerated with Logo 5)
 - Tests: `tests/calc.test.js` — run `node --test tests/calc.test.js` (10/10 pass)
 - Screenshots: `screenshots/home-desktop.png`, `home-mobile390.png`, `nhs-mobile360.png`, `ev-desktop.png`
@@ -45,7 +45,7 @@ Pass: custom 404, CTA above fold, unique meta, OG image, favicon, robots, sitema
 form validation/warnings, privacy, terms, no fake analytics/AdSense ID, error handling, accessibility,
 dropdowns, mobile 390/360, calculator QA, CSV/PDF export.
 N/A: alt text (no content images), loading states (instant static calc), thank-you page (no form
-submission), cookie consent (no cookies set — add only if analytics/ads are added).
+submission), cookie policy page present; cookie consent banner N/A (no cookies set — add consent before analytics/ads).
 Missing / needs owner: real contact email (contact page is an honest placeholder — no mailbox
 invented), analytics ID, AdSense publisher ID for ads.txt (do NOT create ads.txt with a fake ID;
 add `google.com, pub-XXXX, DIRECT, f08c47fec0942fa0` only once a real ID exists).
