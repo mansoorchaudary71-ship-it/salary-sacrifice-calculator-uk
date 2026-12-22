@@ -284,36 +284,22 @@
   });
 })();
 
-/* Homepage hero card (Variation 4): live summary, synced with detailed calculator */
+/* Homepage Hero 10 stats table: synced with detailed calculator */
 (function(){
   if(typeof document==="undefined"||!window.SalarySacrifice)return;
-  var sal=document.getElementById("hero-salary"),mon=document.getElementById("hero-monthly");
-  if(!sal||!mon)return;
-  var tax=document.getElementById("hero-tax"),ni=document.getElementById("hero-ni"),tot=document.getElementById("hero-total");
-  function num(el){return parseFloat(String(el.value).replace(/[^0-9.]/g,""))||0;}
-  function fmt(n){var r=Math.round(n);return "£"+(Math.abs(n-r)<0.005?r.toLocaleString("en-GB"):n.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2}));}
   var detail=document.querySelector('form[data-calc="general"]');
-  function render(sync){
-    var r=window.SalarySacrifice.core(num(sal),num(mon)*12);
+  var sal=document.getElementById("stat-salary"),mon=document.getElementById("stat-monthly");
+  var tax=document.getElementById("hero-tax"),ni=document.getElementById("hero-ni"),tot=document.getElementById("hero-total");
+  if(!detail||!sal||!mon||!tax||!ni||!tot)return;
+  function fmt(n){var r=Math.round(n);return "\u00a3"+(Math.abs(n-r)<0.005?r.toLocaleString("en-GB"):n.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2}));}
+  function render(){
+    var salary=parseFloat(detail.elements["salary"].value)||0;
+    var sacrifice=parseFloat(detail.elements["sacrifice"].value)||0;
+    var r=window.SalarySacrifice.core(salary,sacrifice);
+    sal.textContent=fmt(salary);mon.textContent=fmt(sacrifice/12);
     tax.textContent=fmt(r.taxSaved);ni.textContent=fmt(r.niSaved);tot.textContent=fmt(r.taxSaved+r.niSaved);
-    if(sync&&detail){
-      detail.elements["salary"].value=num(sal);
-      detail.elements["sacrifice"].value=num(mon)*12;
-      detail.dispatchEvent(new Event("input",{bubbles:true}));
-    }
   }
-  sal.addEventListener("input",function(){render(true);});
-  mon.addEventListener("input",function(){render(true);});
-  if(detail){detail.addEventListener("input",function(){
-    if(document.activeElement===sal||document.activeElement===mon)return;
-    sal.value="£"+(parseFloat(detail.elements["salary"].value)||0).toLocaleString("en-GB");
-    mon.value="£"+Math.round((parseFloat(detail.elements["sacrifice"].value)||0)/12).toLocaleString("en-GB");
-    render(false);
-  });}
-  var btn=document.getElementById("hero-calc-btn");
-  if(btn)btn.addEventListener("click",function(){render(true);
-    var t=document.getElementById("calculator");if(t)t.scrollIntoView({behavior:"smooth",block:"start"});});
-  render(false);
+  detail.addEventListener("input",render);render();
 })();
 
 /* Cookie consent banner: no tracking cookies; stores only the dismissal choice */
