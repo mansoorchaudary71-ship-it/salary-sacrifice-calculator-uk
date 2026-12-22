@@ -379,3 +379,19 @@ h1,h2,h3{font-weight:800}
   .report-foot{display:flex;justify-content:space-between;gap:18px;border-top:2px solid #163300;padding-top:10px;
     color:#52606d;font-size:8.5pt;overflow-wrap:anywhere}
 }
+
+/* Typography standard (2026-12-22): Plus Jakarta Sans headings,
+   Inter body/UI, tabular numerals. Layout/colours/formulas unchanged. */
+body,label,table,input,select,textarea,button,.btn,.pay-btn,.faq-list summary{
+ font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif}
+h1,h2,h3,h4,.hero h1,.home-hero h1,.card h2,.card h3,.tool-card h3,
+.pay-body h3,.faq-head h2,.footer-col h3,.modal h1,.modal h2,.modal h3,
+.report-head h1,.report-section h2,.report-warnings h2{
+ font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif}
+h1,.hero h1{font-weight:700;letter-spacing:-0.025em;line-height:1.15}
+.home-hero h1{font-weight:800}
+h2,.faq-head h2{font-weight:700;letter-spacing:-0.02em;line-height:1.25}
+h3,h4,.pay-body h3{font-weight:600;letter-spacing:-0.015em;line-height:1.3}
+table,th,td,input,select,.results-table td,.results-table th,.stats b,
+.hero-result,.hero-result>b,.pay-amount b,.report-kpi strong,.report-table td{
+ font-variant-numeric:tabular-nums}
