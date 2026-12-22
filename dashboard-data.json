@@ -1,0 +1,157 @@
+{
+  "date": "22 Dec 2026",
+  "sites": [
+    {
+      "name": "Easy Grade Tool",
+      "url": "https://www.easygradetool.com/",
+      "sitemap": "https://www.easygradetool.com/sitemap.xml",
+      "pages": 116,
+      "indexed": 68,
+      "notIndexed": 31
+    },
+    {
+      "name": "MyBillPak",
+      "url": "https://mybillpak.com/",
+      "sitemap": "https://mybillpak.com/sitemap.xml",
+      "pages": 233,
+      "indexed": 207,
+      "notIndexed": 26
+    },
+    {
+      "name": "Paycheck Per State",
+      "url": "https://paycheckperstate.com/",
+      "sitemap": "https://paycheckperstate.com/sitemap.xml",
+      "pages": 33,
+      "indexed": 26,
+      "notIndexed": 1
+    },
+    {
+      "name": "JustWordCount",
+      "url": "https://justwordcount.com/",
+      "sitemap": "https://justwordcount.com/sitemap.xml",
+      "pages": 20,
+      "indexed": 16,
+      "notIndexed": 4
+    },
+    {
+      "name": "Salary Sacrifice UK (preview)",
+      "url": "https://mansoorchaudary71-ship-it.github.io/salary-sacrifice-calculator-uk/",
+      "sitemap": "https://mansoorchaudary71-ship-it.github.io/salary-sacrifice-calculator-uk/sitemap.xml",
+      "pages": 11,
+      "indexed": "Pending",
+      "notIndexed": "—"
+    }
+  ],
+  "keywords": {
+    "verified": 2,
+    "target": 30,
+    "latest": "Salary Sacrifice Calculator UK — 20K vol, KD 6, CPS 1.58, lowest DR 0",
+    "checkpoint": "7 by 23 Dec (5 more needed)"
+  },
+  "backlinks": {
+    "target": "2 per site / day (8 total)",
+    "latest": "LaunchFree JustWordCount live 22 Dec; TinyLaunch 18 Jan 2027"
+  },
+  "indexing": {
+    "latest": "22 Dec: 11 submitted, 46 already indexed skipped",
+    "next": "EGT Anna/Bangalore, MyBillPak Pakistan Post, Paycheck Contact first"
+  },
+  "runs": [
+    [
+      "07:00",
+      "Dashboard"
+    ],
+    [
+      "09:08",
+      "4-site health check"
+    ],
+    [
+      "10:00",
+      "GSC indexing"
+    ],
+    [
+      "11:05",
+      "Backlinks"
+    ],
+    [
+      "13:00",
+      "Free pre-screen"
+    ],
+    [
+      "17:30",
+      "Ahrefs keyword research"
+    ]
+  ],
+  "dashboard": {
+    "owner": "Muhammad Mansoor Haidar · Okara, Punjab",
+    "goal": "$1 million from websites in 1 year (by 29 Oct 2027)",
+    "gscSnapshot": "15 Dec 2026 complete day (previous dashboard)",
+    "gsc": [
+      [
+        "MyBillPak",
+        "16 clicks · 839 imp · pos 12.3"
+      ],
+      [
+        "JustWordCount",
+        "1 click · 81 imp · pos 23.3"
+      ],
+      [
+        "Easy Grade Tool",
+        "0 clicks · 21 imp · pos 59.7"
+      ]
+    ],
+    "mybill": "Peak 13 Dec 29 clicks/1,307 imp · 17–20 Dec 0 clicks · manual/security clean (22 Dec report)",
+    "banked": [
+      [
+        "gcf calculator",
+        "92K · KD 0"
+      ],
+      [
+        "texas paycheck calculator",
+        "33K · KD 0"
+      ],
+      [
+        "heloc calculator",
+        "33K · KD 4"
+      ],
+      [
+        "future value calculator",
+        "28K · KD 5"
+      ],
+      [
+        "a1c calculator",
+        "22K · KD 5"
+      ],
+      [
+        "florida paycheck calculator",
+        "19K · KD 0"
+      ]
+    ],
+    "mail": [
+      [
+        "LaunchFree",
+        "JustWordCount listing live 22 Dec — votes this week"
+      ],
+      [
+        "TinyLaunch",
+        "JustWordCount launch 18 Jan 2027"
+      ],
+      [
+        "GitHub",
+        "JustWordCount deploy failed 16 Dec, fixed/live 21 Dec"
+      ],
+      [
+        "Search Console",
+        "Indexing validation notices — checked, no code fault"
+      ]
+    ],
+    "ebiz": "Pending — secure credential card not completed, applications not checked"
+  },
+  "open": [
+    "Salary Sacrifice domain (owner)",
+    "PakPortalOnline domain/DNS/mailbox",
+    "MyBillPak real bill check with CAPTCHA",
+    "AdSense publisher ID / analytics IDs",
+    "Paycheck support@ receipt confirm"
+  ]
+}
