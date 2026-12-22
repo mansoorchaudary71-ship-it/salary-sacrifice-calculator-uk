@@ -282,3 +282,21 @@ h1,h2,h3{font-weight:800}
 @media(max-width:900px){.pay-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.pay-grid{grid-template-columns:1fr}.pay-photo{height:160px}}
 @media(prefers-reduced-motion:reduce){.pay-card,.pay-btn{transition:none}.pay-card:hover,.pay-calc:hover{transform:none}}
+
+/* FAQ accordion like other sites, Forest Lime (2026-12-22) */
+.faq-section{margin:34px 0 10px}
+.faq-head{text-align:center;max-width:640px;margin:0 auto 24px}
+.faq-kicker{display:inline-block;background:#eef7e8;color:#163300;font:700 12px Inter,sans-serif;letter-spacing:.12em;padding:7px 14px;border-radius:999px}
+.faq-head h2{font:800 34px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em;color:#163300;margin:14px 0 8px}
+.faq-head p{color:#5d6d63;margin:0;font-size:16px}
+.faq-list{display:grid;gap:14px;max-width:860px;margin:0 auto}
+.faq-list details{background:#fff;border:1px solid #e3eae4;border-radius:16px;box-shadow:0 8px 24px rgba(22,51,0,.06);padding:0;overflow:hidden;transition:border-color .18s,box-shadow .18s}
+.faq-list details[open]{border-color:#b9d8a8;box-shadow:0 14px 34px rgba(22,51,0,.10)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 22px;font:800 18px "Plus Jakarta Sans",Inter,sans-serif;color:#163300}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#9fe870;color:#163300;display:grid;place-items:center;font:800 22px Inter,sans-serif;transition:transform .2s}
+.faq-list details[open] summary:after{transform:rotate(45deg)}
+.faq-list summary:focus-visible{outline:3px solid rgba(47,107,58,.35);outline-offset:-3px}
+.faq-list details p{margin:0;padding:0 22px 22px;color:#3d4d43;font-size:16px;line-height:1.65}
+@media(max-width:620px){.faq-head h2{font-size:28px}.faq-list summary{font-size:16px;padding:17px 18px}.faq-list details p{padding:0 18px 18px}}
+@media(prefers-reduced-motion:reduce){.faq-list details,.faq-list summary:after{transition:none}}
