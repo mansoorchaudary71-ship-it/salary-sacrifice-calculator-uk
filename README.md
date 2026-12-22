@@ -3,14 +3,14 @@
 Static HTML/CSS/JS site, built 22 December 2026. Repo: github.com/mansoorchaudary71-ship-it/salary-sacrifice-calculator-uk. No domain bought yet; GitHub Pages preview until domain launch.
 Verified niche (per brief): UK salary sacrifice calculator cluster, 20K volume, KD 6, CPS 1.58, lowest DR 0.
 
-## Pages (12)
+## Pages (14)
 - `/` hub calculator (£45,000 / £3,600 default)
 - `/pension-salary-sacrifice-calculator/` (£65,000 / £6,000, April 2029 £2,000 NI cap)
 - `/ev-salary-sacrifice-calculator/` (£50,000, £500/mo, £40,000 list, 4% BiK 2026/27)
 - `/nhs-salary-sacrifice-calculator/` (£38,000, £400/mo, pensionable-pay + 1/54 CARE warning)
 - `/cycle-to-work-calculator/` (£35,000, £1,200 package, 12 months)
 - `/childcare-salary-sacrifice/` (vouchers closed to new applicants since 4 Oct 2018; vs Tax-Free Childcare)
-- `/about/` `/privacy/` `/cookie-policy/` `/terms/` `/contact/` `404.html` `sitemap.xml` `robots.txt`
+- `/about/` `/privacy/` `/cookie-policy/` `/terms/` `/disclaimer/` `/methodology/` `/contact/` `404.html` `sitemap.xml` `robots.txt`
 - Assets: `assets/style.css`, `assets/calc.js`, `assets/logo.svg` (Logo 5 Pension Sprout, selected 2026-12-22; header/footer lockup), `assets/favicon.svg` (same mark), `assets/og-image.png` (1200×630, regenerated with Logo 5)
 - Tests: `tests/calc.test.js` — run `node --test tests/calc.test.js` (10/10 pass)
 - Screenshots: `screenshots/home-desktop.png`, `home-mobile390.png`, `nhs-mobile360.png`, `ev-desktop.png`

@@ -242,3 +242,18 @@
     var t=document.getElementById("calculator");if(t)t.scrollIntoView({behavior:"smooth",block:"start"});});
   render(false);
 })();
+
+/* Cookie consent banner: no tracking cookies; stores only the dismissal choice */
+(function(){
+  if(typeof document==="undefined")return;
+  try{if(window.localStorage.getItem("cookie-consent"))return;}catch(e){}
+  var link=document.querySelector('a[href$="cookie-policy/"]');
+  var href=link?link.getAttribute("href"):"cookie-policy/";
+  var bar=document.createElement("div");
+  bar.className="cookie-banner";bar.setAttribute("role","region");bar.setAttribute("aria-label","Cookie notice");
+  bar.innerHTML='<p>We set no tracking or advertising cookies. We only remember that you closed this notice. <a href="'+href+'">Cookie policy</a></p><div class="cookie-btns"><button type="button" class="cookie-reject">Reject non-essential</button><button type="button" class="cookie-accept">Accept</button></div>';
+  document.body.appendChild(bar);
+  function choose(v){try{window.localStorage.setItem("cookie-consent",v);}catch(e){}bar.remove();}
+  bar.querySelector(".cookie-accept").addEventListener("click",function(){choose("accepted");});
+  bar.querySelector(".cookie-reject").addEventListener("click",function(){choose("rejected");});
+})();
