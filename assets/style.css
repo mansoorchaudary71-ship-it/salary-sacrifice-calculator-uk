@@ -552,5 +552,5 @@ nav.main .drop-menu a:focus-visible{outline:3px solid rgba(47,107,58,.35);outlin
 
 /* Header less solid / more transparent (2026-12-22): glass bar,
    photo shows through on homepage; blur keeps nav readable. */
-header.site{background:rgba(10,38,14,.42);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.14)}
-.home-hero header.site{background:rgba(10,38,14,.30);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.16)}
+header.site{background:rgba(10,38,14,.22);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:0;box-shadow:none}
+.home-hero header.site{background:rgba(10,38,14,.15);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:0;box-shadow:none}
