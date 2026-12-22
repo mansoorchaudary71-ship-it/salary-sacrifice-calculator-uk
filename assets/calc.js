@@ -181,7 +181,7 @@
   });
 })(typeof window !== "undefined" ? window : this);
 
-/* Dropdown (click + hover + mobile), CSV export, print */
+/* Dropdown (click + hover + mobile), Excel report, PDF/print report */
 (function(){
   if(typeof document==="undefined")return;
   document.querySelectorAll(".dropdown").forEach(function(dd){
@@ -193,21 +193,94 @@
     document.addEventListener("click",function(e){if(!dd.contains(e.target)){dd.classList.remove("open");btn.setAttribute("aria-expanded","false");}});
     dd.addEventListener("keydown",function(e){if(e.key==="Escape"){dd.classList.remove("open");btn.setAttribute("aria-expanded","false");btn.focus();}});
   });
-  document.querySelectorAll("[data-export-csv]").forEach(function(btn){
+
+  var names={general:"Salary sacrifice",pension:"Pension salary sacrifice",ev:"Electric car salary sacrifice",
+    nhs:"NHS salary sacrifice",cycle:"Cycle to Work",childcare:"Childcare salary sacrifice"};
+  function cleanLabel(label,input){
+    var clone=label.cloneNode(true);
+    clone.querySelectorAll("input,select,textarea,.hint").forEach(function(el){el.remove();});
+    return clone.textContent.replace(/\s+/g," ").replace(/\s*\((?:£|%)\)\s*$/,"").trim();
+  }
+  function unitFor(label,input){
+    if(/\(£\)/.test(label.textContent))return "£";
+    if(/\(%\)/.test(label.textContent))return "%";
+    if(input.name==="hours")return "hours/week";
+    if(input.name==="months")return "months";
+    if(input.name==="children")return "children";
+    return "";
+  }
+  function collectReport(){
+    var form=document.querySelector("form[data-calc]");
+    var type=form?form.getAttribute("data-calc"):"general";
+    var now=new Date();
+    var inputs=[];
+    if(form)form.querySelectorAll("label").forEach(function(label){
+      var input=label.querySelector("input,select,textarea");
+      if(!input||!input.name)return;
+      inputs.push({label:cleanLabel(label,input),value:parseFloat(input.value)||0,unit:unitFor(label,input)});
+    });
+    var results=[];
+    document.querySelectorAll(".results-table tr").forEach(function(tr){
+      var th=tr.querySelector("th"),td=tr.querySelector("td");
+      if(!th||!td)return;
+      results.push({label:th.textContent.replace(/\s+/g," ").trim(),
+        value:parseFloat(td.textContent.replace(/[^0-9.\-]/g,""))||0,
+        strong:tr.classList.contains("strong")});
+    });
+    var warnings=[];
+    document.querySelectorAll(".calc-warning p").forEach(function(p){
+      var text=p.textContent.replace(/\s+/g," ").trim();if(text)warnings.push(text);
+    });
+    var h1=document.querySelector("h1");
+    return {
+      title:h1?h1.textContent.replace(/\s+/g," ").trim():document.title,
+      calculator:names[type]||"Salary sacrifice",
+      generatedLabel:now.toLocaleString("en-GB",{day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"}),
+      generatedIso:now.toISOString(),
+      source:window.location.href,
+      inputs:inputs,results:results,warnings:warnings,
+      fileBase:(window.SalaryReport?window.SalaryReport.slug(names[type]||"salary-sacrifice"):"salary-sacrifice")+
+        "-report-"+now.toISOString().slice(0,10)
+    };
+  }
+  function setStatus(text){var st=document.querySelector(".export-status");if(st)st.textContent=text;}
+
+  document.querySelectorAll("[data-export-xlsx],[data-export-csv]").forEach(function(btn){
     btn.addEventListener("click",function(){
-      var rows=[["Item","Amount"]];
-      document.querySelectorAll(".results-table tr").forEach(function(tr){
-        var th=tr.querySelector("th"),td=tr.querySelector("td");
-        if(th&&td)rows.push([th.textContent.trim(),td.textContent.trim()]);
-      });
-      var csv=rows.map(function(r){return r.map(function(c){return '"'+c.replace(/"/g,'""')+'"';}).join(",");}).join("\n");
-      var a=document.createElement("a");
-      a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
-      a.download="salary-sacrifice-result.csv";a.click();URL.revokeObjectURL(a.href);var st=document.querySelector(".export-status");if(st)st.textContent="CSV download started. Check your downloads folder.";
+      if(!window.SalaryReport){setStatus("Excel report could not be created. Please refresh and try again.");return;}
+      try{
+        var report=collectReport();
+        var bytes=window.SalaryReport.buildExcelReport(report);
+        var blob=new Blob([bytes],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
+        var url=URL.createObjectURL(blob),a=document.createElement("a");
+        a.href=url;a.download=report.fileBase+".xlsx";document.body.appendChild(a);a.click();a.remove();
+        setTimeout(function(){URL.revokeObjectURL(url);},1000);
+        setStatus("Excel report download started. Check your downloads folder.");
+      }catch(e){setStatus("Excel report could not be created. Please check your inputs and try again.");}
     });
   });
+
   document.querySelectorAll("[data-print]").forEach(function(btn){
-    btn.addEventListener("click",function(){window.print();});
+    btn.addEventListener("click",function(){
+      if(!window.SalaryReport){window.print();return;}
+      var report=collectReport();
+      var holder=document.getElementById("print-report");
+      if(!holder){holder=document.createElement("section");holder.id="print-report";document.body.appendChild(holder);}
+      holder.innerHTML=window.SalaryReport.buildPdfReportHtml(report);
+      var oldTitle=document.title;
+      document.title=report.fileBase;
+      document.body.classList.add("printing-report");
+      setStatus("PDF report ready — choose “Save as PDF” in the print window.");
+      var cleaned=false;
+      function cleanup(){
+        if(cleaned)return;cleaned=true;
+        document.body.classList.remove("printing-report");
+        document.title=oldTitle;
+        window.removeEventListener("afterprint",cleanup);
+      }
+      window.addEventListener("afterprint",cleanup);
+      setTimeout(function(){window.print();setTimeout(cleanup,1500);},50);
+    });
   });
 })();
 

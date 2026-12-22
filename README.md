@@ -37,13 +37,13 @@ Screenshots visually checked desktop + 390 + 360 — no overflow seen.
 - Pairwise similarity (5-gram, main excl. related): max 6.5% — under the 10% rule.
 - Internal links: 0 broken across 11 pages. Unique title + meta description on all 11 pages.
 - JSON-LD valid: FAQPage (5–6 Qs/tool page), WebApplication + BreadcrumbList on tool pages.
-- CSV result download + Print/save-PDF on every calculator. Dropdown nav: hover, click, Esc, mobile.
+- Professional Excel (.xlsx) report download + print/save-PDF report on every calculator. Dropdown nav: hover, click, Esc, mobile.
 - Accessibility: labels on inputs, aria-live results, focus rings, 44px targets, skip link, noscript note.
 
 ## 20-point checklist — honest status
 Pass: custom 404, CTA above fold, unique meta, OG image, favicon, robots, sitemap, responsive,
 form validation/warnings, privacy, terms, no fake analytics/AdSense ID, error handling, accessibility,
-dropdowns, mobile 390/360, calculator QA, CSV/PDF export.
+dropdowns, mobile 390/360, calculator QA, Excel/PDF report export.
 N/A: alt text (no content images), loading states (instant static calc), thank-you page (no form
 submission), cookie policy page present; cookie consent banner N/A (no cookies set — add consent before analytics/ads).
 Missing / needs owner: real contact email (contact page is an honest placeholder — no mailbox
