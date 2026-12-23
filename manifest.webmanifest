@@ -1,0 +1,13 @@
+{
+  "name": "Salary Sacrifice Calculator UK",
+  "short_name": "Salary Sacrifice",
+  "description": "Free UK salary sacrifice calculators for 2026/27: pension, electric car, NHS, cycle to work and childcare.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#163300",
+  "theme_color": "#163300",
+  "icons": [
+    { "src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
