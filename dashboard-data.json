@@ -1,5 +1,5 @@
 {
-  "date": "22 Dec 2026",
+  "date": "23 Dec 2026",
   "sites": [
     {
       "name": "Easy Grade Tool",
@@ -37,7 +37,7 @@
       "name": "Salary Sacrifice UK (preview)",
       "url": "https://mansoorchaudary71-ship-it.github.io/salary-sacrifice-calculator-uk/",
       "sitemap": "https://mansoorchaudary71-ship-it.github.io/salary-sacrifice-calculator-uk/sitemap.xml",
-      "pages": 11,
+      "pages": 14,
       "indexed": "Pending",
       "notIndexed": "—"
     }
@@ -45,20 +45,20 @@
   "keywords": {
     "verified": 2,
     "target": 30,
-    "latest": "Salary Sacrifice Calculator UK — 20K vol, KD 6, CPS 1.58, lowest DR 0",
-    "checkpoint": "7 by 23 Dec (5 more needed)"
+    "latest": "23 Dec early: gamepad candidate 53K vol, Ahrefs restriction blocked KD/CPS/DR — 0 new, still 2/30",
+    "checkpoint": "7 by 23 Dec missed unless restriction clears today (5 more needed, behind by 5)"
   },
   "backlinks": {
-    "target": "2 per site / day (8 total)",
-    "latest": "LaunchFree JustWordCount live 22 Dec; TinyLaunch 18 Jan 2027"
+    "target": "Paycheck only 4/day; EGT, MyBillPak, JustWordCount paused",
+    "latest": "22 Dec Paycheck 2/4 (Medium live + Product Hunt 23 Dec 1:01 PM PKT); Uneed declined, replacement owed 23 Dec"
   },
   "indexing": {
-    "latest": "22 Dec: 11 submitted, 46 already indexed skipped",
-    "next": "EGT Anna/Bangalore, MyBillPak Pakistan Post, Paycheck Contact first"
+    "latest": "22 Dec: 11 submitted, 46 already indexed skipped (GSC Pages snapshot 18 Dec)",
+    "next": "23 Dec: EGT Anna/Bangalore, MyBillPak Pakistan Post, Paycheck Contact; JustWordCount queue exhausted"
   },
   "runs": [
     [
-      "07:00",
+      "07:10",
       "Dashboard"
     ],
     [
@@ -129,6 +129,10 @@
     ],
     "mail": [
       [
+        "Uneed",
+        "Paycheck submission declined 22 Dec — paid route not taken, replacement owed"
+      ],
+      [
         "LaunchFree",
         "JustWordCount listing live 22 Dec — votes this week"
       ],
@@ -137,17 +141,16 @@
         "JustWordCount launch 18 Jan 2027"
       ],
       [
-        "GitHub",
-        "JustWordCount deploy failed 16 Dec, fixed/live 21 Dec"
-      ],
-      [
         "Search Console",
         "Indexing validation notices — checked, no code fault"
       ]
     ],
-    "ebiz": "Pending — secure credential card not completed, applications not checked"
+    "ebiz": "Pending — secure sign-in card not completed, applications not checked"
   },
   "open": [
+    "Ahrefs restriction clear ho to gamepad resume (search 1 repeat nahi)",
+    "Paycheck Product Hunt launch 23 Dec 1:01 PM PKT check",
+    "Paycheck backlink replacement + Clutch final submission",
     "Salary Sacrifice domain (owner)",
     "PakPortalOnline domain/DNS/mailbox",
     "MyBillPak real bill check with CAPTCHA",
