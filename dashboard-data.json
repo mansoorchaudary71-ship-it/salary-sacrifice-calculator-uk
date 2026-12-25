@@ -1,37 +1,37 @@
 {
-  "date": "24 Dec 2026",
+  "date": "25 Dec 2026",
   "sites": [
     {
       "name": "Easy Grade Tool",
       "url": "https://www.easygradetool.com/",
       "sitemap": "https://www.easygradetool.com/sitemap.xml",
-      "pages": 116,
-      "indexed": 68,
-      "notIndexed": 31
+      "pages": 125,
+      "indexed": 82,
+      "notIndexed": 38
     },
     {
       "name": "MyBillPak",
       "url": "https://mybillpak.com/",
       "sitemap": "https://mybillpak.com/sitemap.xml",
-      "pages": 233,
-      "indexed": 207,
-      "notIndexed": 26
+      "pages": 20,
+      "indexed": "Pending",
+      "notIndexed": "—"
     },
     {
       "name": "Paycheck Per State",
       "url": "https://paycheckperstate.com/",
       "sitemap": "https://paycheckperstate.com/sitemap.xml",
       "pages": 33,
-      "indexed": 26,
-      "notIndexed": 1
+      "indexed": 30,
+      "notIndexed": 6
     },
     {
       "name": "JustWordCount",
       "url": "https://justwordcount.com/",
       "sitemap": "https://justwordcount.com/sitemap.xml",
       "pages": 20,
-      "indexed": 16,
-      "notIndexed": 4
+      "indexed": 20,
+      "notIndexed": 0
     },
     {
       "name": "Salary Sacrifice UK (preview)",
@@ -45,16 +45,16 @@
   "keywords": {
     "verified": 2,
     "target": 30,
-    "latest": "23 Dec queue done 10/10 searches: gamepad KD67, birth chart 63, tap tempo 23, unfollowers 49 killed; survivors key finder KD0/19K US + backwards text KD6 + civil reserve — 0 new, still 2/30",
-    "checkpoint": "7 by 23 Dec MISSED (behind by 5); next 14 by 30 Dec; 24 Dec 08:00 early run: key finder cluster/DR first, fancy text generator behind it"
+    "latest": "24 Dec dono runs Ahrefs-blocked (rseotools seat free/restricted, 0/10 searches, 0 new, still 2/30); shaam check: fancy KD72, microphone KD66, chord KD31 killed; key finder KD2/>10K lekin top DR64-78, lowest top-5 DR uncaptured — candidate only, NOT verified",
+    "checkpoint": "14 by 30 Dec (12 more needed); DR limit 20 (24 Dec evening rule); Ahrefs seat restore seller contact se hoga"
   },
   "backlinks": {
     "target": "Paycheck only 4/day; EGT, MyBillPak, JustWordCount paused",
-    "latest": "23 Dec Paycheck 4/4: Indie Hackers + Peerlist live, LaunchIgniter + PitchWall pending review"
+    "latest": "24 Dec Paycheck 1/4: SaaS Pirate pending; assigned 4 blocked (badge/paid/mismatch), queue exhausted under free/no-badge rules — shortfall plain"
   },
   "indexing": {
-    "latest": "23 Dec: 12 submitted, 20 already indexed skipped; quota hit EGT/Paycheck/MyBillPak; JustWordCount queue exhausted",
-    "next": "24 Dec first: EGT rgpv, Paycheck photo-credits, MyBillPak maryam-ki-dastak (quota-blocked 23 Dec)"
+    "latest": "24 Dec: 8 submitted (MyBillPak 7, Paycheck photo-credits 1), 45 already indexed skipped; EGT quota hit rgpv par; Pages snapshot 21/12: EGT 82/38, MyBillPak 218/16 (DISCO-only se pehle), JustWordCount 20/0, Paycheck 30/6",
+    "next": "25 Dec: EGT rgpv, srm, vit, contact, disclaimer, phir 9 naye blog pages; MyBillPak institution queue DISCO-only ke baad moot"
   },
   "runs": [
     [
@@ -85,7 +85,7 @@
   "dashboard": {
     "owner": "Muhammad Mansoor Haidar · Okara, Punjab",
     "goal": "$1 million from websites in 1 year (by 29 Oct 2027)",
-    "gscSnapshot": "15 Dec 2026 complete day (previous dashboard)",
+    "gscSnapshot": "15 Dec 2026 complete day (previous dashboard snapshot)",
     "gsc": [
       [
         "MyBillPak",
@@ -100,7 +100,7 @@
         "0 clicks · 21 imp · pos 59.7"
       ]
     ],
-    "mybill": "Peak 13 Dec 29 clicks/1,307 imp · 17–20 Dec 0 clicks · manual/security clean (22 Dec report)",
+    "mybill": "25 Dec DISCO-only live: sitemap 20 (homepage + 11 PITC DISCOs + K-Electric + 7 company/legal), 213 routes deleted; peak 13 Dec 29 clicks/1,307 imp, 17-20 Dec 0 clicks",
     "banked": [
       [
         "gcf calculator",
@@ -129,27 +129,28 @@
     ],
     "mail": [
       [
+        "BetaList",
+        "Paycheck submission saved — completing needs paid plan from $39, not paid"
+      ],
+      [
+        "Techbasedirectory",
+        "Paycheck $10 listing offer — not paid"
+      ],
+      [
         "Product Hunt",
         "Paycheck Per State launch live 23 Dec"
       ],
       [
-        "LaunchFree",
-        "JustWordCount listing live 22 Dec — votes this week"
-      ],
-      [
         "TinyLaunch",
         "JustWordCount launch 18 Jan 2027"
-      ],
-      [
-        "Search Console",
-        "Indexing validation notices — checked, no code fault"
       ]
     ],
     "ebiz": "Pending — secure sign-in card not completed, applications not checked"
   },
   "open": [
-    "24 Dec 08:00 keyword early run: key finder verify, phir fancy text generator",
-    "Paycheck backlinks 24 Dec: FoundrList, Tekpon, Open Tools, Next Gen Tools",
+    "Ahrefs seat restore: seller contact se report (owner ke purchase chat/receipt se)",
+    "Key finder lowest top-5 DR capture — DR 20 limit ke andar ho tabhi verified",
+    "Paycheck backlinks 25 Dec: LaunchFree retry/user tick, Firsto recheck, naye quality sources",
     "Salary Sacrifice domain (owner) — abhi deferred",
     "PakPortalOnline domain/DNS/mailbox (owner)",
     "MyBillPak real bill check with CAPTCHA (owner)",
