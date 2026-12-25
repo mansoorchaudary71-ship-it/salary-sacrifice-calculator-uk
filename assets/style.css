@@ -578,3 +578,21 @@ header.site{background:rgba(10,38,14,.22);backdrop-filter:blur(14px) saturate(14
    only by the .open class from the Calculators button. Hover and
    focus-within no longer keep it open, so a second tap/click closes
    it on mobile and desktop. About/Guides removed from header. */
+
+/* Contact icon buttons (2026-12-25, owner request): Email / WhatsApp /
+   Call, 48px circles, same colours everywhere. Call button inverts on
+   the dark footer. */
+.contact-icons{display:inline-flex;align-items:center;gap:12px;margin:14px 0 6px}
+.contact-icons a{display:inline-flex!important;align-items:center;justify-content:center;width:48px;height:48px;min-height:48px;border-radius:9999px!important;box-shadow:0 1px 2px rgba(0,0,0,.05);text-decoration:none!important;transition:transform 150ms ease,background-color 150ms ease}
+.contact-icons a:hover{transform:scale(1.1)}
+.contact-icons a:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+.contact-icons svg{width:24px;height:24px;flex:none}
+.contact-icons .ci-email{background:#2563eb!important;color:#ffffff!important}
+.contact-icons .ci-email:hover{background:#1d4ed8!important;color:#ffffff!important}
+.contact-icons .ci-whatsapp{background:#25d366!important;color:#ffffff!important}
+.contact-icons .ci-whatsapp:hover{background:#1eb85a!important;color:#ffffff!important}
+.contact-icons .ci-call{background:#0d0c22!important;color:#ffffff!important}
+.contact-icons .ci-call:hover{background:#2a2947!important;color:#ffffff!important}
+.contact-icons.on-dark .ci-call{background:#ffffff!important;color:#0d0c22!important}
+.contact-icons.on-dark .ci-call:hover{background:#f3f3f4!important;color:#0d0c22!important}
+@media(prefers-reduced-motion:reduce){.contact-icons a{transition:none}.contact-icons a:hover{transform:none}}
