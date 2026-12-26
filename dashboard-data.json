@@ -1,5 +1,5 @@
 {
-  "date": "25 Dec 2026",
+  "date": "26 Dec 2026",
   "sites": [
     {
       "name": "Easy Grade Tool",
@@ -14,6 +14,14 @@
       "url": "https://mybillpak.com/",
       "sitemap": "https://mybillpak.com/sitemap.xml",
       "pages": 20,
+      "indexed": 20,
+      "notIndexed": 0
+    },
+    {
+      "name": "PakPortalOnline",
+      "url": "https://pakportalonline.com/",
+      "sitemap": "https://pakportalonline.com/sitemap.xml",
+      "pages": 310,
       "indexed": "Pending",
       "notIndexed": "—"
     },
@@ -43,18 +51,18 @@
     }
   ],
   "keywords": {
-    "verified": 2,
+    "verified": 3,
     "target": 30,
-    "latest": "24 Dec dono runs Ahrefs-blocked (rseotools seat free/restricted, 0/10 searches, 0 new, still 2/30); shaam check: fancy KD72, microphone KD66, chord KD31 killed; key finder KD2/>10K lekin top DR64-78, lowest top-5 DR uncaptured — candidate only, NOT verified",
-    "checkpoint": "14 by 30 Dec (12 more needed); DR limit 20 (24 Dec evening rule); Ahrefs seat restore seller contact se hoga"
+    "latest": "25 Dec niche #3 VERIFIED: Key Finder KD2, US 19K, cluster 13 terms ~44.4K/mo, CPS 0.80, lowest top-5 DR0 (keypitch.com; DA no-data/unlisted, not 0); Ahrefs seat restored, 10/10 searches, credits not displayed; wheel/guitar/signature/epoch etc killed KD>8; Ready-for-Domain site built same day (22 pages)",
+    "checkpoint": "14 by 30 Dec (11 more needed in 5 runs); gates KD maximum 8, DR/DA less than 20"
   },
   "backlinks": {
     "target": "Paycheck only 4/day; EGT, MyBillPak, JustWordCount paused",
-    "latest": "24 Dec Paycheck 1/4: SaaS Pirate pending; assigned 4 blocked (badge/paid/mismatch), queue exhausted under free/no-badge rules — shortfall plain"
+    "latest": "25 Dec Paycheck 4/4: Pinterest + F6S live, HackerNoon + Crunchbase pending review; LaunchFree/Firsto/Serchen/TrustRadius blocked, same-day substitutes filled; StartupBase free queue Pending Review (no badge/payment)"
   },
   "indexing": {
-    "latest": "24 Dec: 8 submitted (MyBillPak 7, Paycheck photo-credits 1), 45 already indexed skipped; EGT quota hit rgpv par; Pages snapshot 21/12: EGT 82/38, MyBillPak 218/16 (DISCO-only se pehle), JustWordCount 20/0, Paycheck 30/6",
-    "next": "25 Dec: EGT rgpv, srm, vit, contact, disclaimer, phir 9 naye blog pages; MyBillPak institution queue DISCO-only ke baad moot"
+    "latest": "25 Dec: PakPortalOnline sitemap Success 310 discovered, 11 submitted then quota (qesco-bill par ruka); EGT 82/38 (21/12 snapshot), 0 submitted quota, queue 14; MyBillPak 20/20 indexed; JustWordCount 20/0; Paycheck 30/6, queue empty",
+    "next": "26 Dec focus PakPortalOnline: qesco-bill, tesco-bill, portal hubs, phir institutions sitemap order; EGT queue 14 baqi"
   },
   "runs": [
     [
@@ -100,7 +108,7 @@
         "0 clicks · 21 imp · pos 59.7"
       ]
     ],
-    "mybill": "25 Dec DISCO-only live: sitemap 20 (homepage + 11 PITC DISCOs + K-Electric + 7 company/legal), 213 routes deleted; peak 13 Dec 29 clicks/1,307 imp, 17-20 Dec 0 clicks",
+    "mybill": "25 Dec DISCO-only live: sitemap 20 (homepage + 11 PITC DISCOs + K-Electric + 7 company/legal), 213 routes deleted, 20/20 indexed; peak 13 Dec 29 clicks/1,307 imp, 17-20 Dec 0 clicks; check-ins 27 Dec, 10 Jan",
     "banked": [
       [
         "gcf calculator",
@@ -129,16 +137,20 @@
     ],
     "mail": [
       [
+        "StartupBase",
+        "Paycheck free queue joined 25 Dec — Pending Review, no badge/payment, not live yet"
+      ],
+      [
+        "HackerNoon",
+        "Story submitted 25 Dec, awaiting editorial review — not live"
+      ],
+      [
         "BetaList",
         "Paycheck submission saved — completing needs paid plan from $39, not paid"
       ],
       [
         "Techbasedirectory",
         "Paycheck $10 listing offer — not paid"
-      ],
-      [
-        "Product Hunt",
-        "Paycheck Per State launch live 23 Dec"
       ],
       [
         "TinyLaunch",
@@ -148,11 +160,11 @@
     "ebiz": "Pending — secure sign-in card not completed, applications not checked"
   },
   "open": [
-    "Ahrefs seat restore: seller contact se report (owner ke purchase chat/receipt se)",
-    "Key finder lowest top-5 DR capture — DR 20 limit ke andar ho tabhi verified",
-    "Paycheck backlinks 25 Dec: LaunchFree retry/user tick, Firsto recheck, naye quality sources",
+    "Key Finder: key-finder-site repo create + GitHub App select + Pages enable (owner); domain baad mein",
+    "PakPortalOnline: real bill end-to-end CAPTCHA proof, phone speed hard-refresh check, support@ receipt, IndexNow tap, logo push card (owner checks)",
+    "Keyword pace: 14 by 30 Dec ke liye 11 more verified chahiye — 26 Dec fresh families only",
+    "Paycheck backlinks 26 Dec: StartupBlink, FinancesOnline, Crozdesk, GetApp/Software Advice",
     "Salary Sacrifice domain (owner) — abhi deferred",
-    "PakPortalOnline domain/DNS/mailbox (owner)",
     "MyBillPak real bill check with CAPTCHA (owner)",
     "AdSense publisher ID ads.txt mein (ID aane par)",
     "Paycheck support@ receipt confirm",
