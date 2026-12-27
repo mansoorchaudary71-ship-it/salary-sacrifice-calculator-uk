@@ -1,11 +1,11 @@
 {
-  "date": "26 Dec 2026",
+  "date": "27 Dec 2026",
   "sites": [
     {
       "name": "Easy Grade Tool",
       "url": "https://www.easygradetool.com/",
       "sitemap": "https://www.easygradetool.com/sitemap.xml",
-      "pages": 125,
+      "pages": 126,
       "indexed": 82,
       "notIndexed": 38
     },
@@ -51,18 +51,18 @@
     }
   ],
   "keywords": {
-    "verified": 3,
+    "verified": 4,
     "target": 30,
-    "latest": "25 Dec niche #3 VERIFIED: Key Finder KD2, US 19K, cluster 13 terms ~44.4K/mo, CPS 0.80, lowest top-5 DR0 (keypitch.com; DA no-data/unlisted, not 0); Ahrefs seat restored, 10/10 searches, credits not displayed; wheel/guitar/signature/epoch etc killed KD>8; Ready-for-Domain site built same day (22 pages)",
-    "checkpoint": "14 by 30 Dec (11 more needed in 5 runs); gates KD maximum 8, DR/DA less than 20"
+    "latest": "26 Dec niche #4 VERIFIED: Morse Code Translator KD0, US 292K, cluster 308K/mo, CPS 1.17, lowest top-5 DR0, weakest DA 3-8; preview live, Ready-for-Domain; night free hunt 0 verified (fancy text/mic test/zalgo/runes candidates only)",
+    "checkpoint": "14 by 30 Dec (10 more needed in 4 runs); gates KD maximum 12, cluster at least 15,000/mo, DR/DA strictly under 20"
   },
   "backlinks": {
-    "target": "Paycheck only 4/day; EGT, MyBillPak, JustWordCount paused",
-    "latest": "25 Dec Paycheck 4/4: Pinterest + F6S live, HackerNoon + Crunchbase pending review; LaunchFree/Firsto/Serchen/TrustRadius blocked, same-day substitutes filled; StartupBase free queue Pending Review (no badge/payment)"
+    "target": "Paycheck 4/day + PakPortalOnline 4/day; EGT/JustWordCount paused, MyBillPak none",
+    "latest": "26 Dec PakPortalOnline 4/4 (Indie Hackers + Peerlist live; Nishan.pk + AlternativeTo pending); Paycheck 0/4 counted shortfall (Crozdesk accepted, magic-link click owed; StartupBlink password owed; FinancesOnline form broken; GetApp/Software Advice blocked); Crunchbase Paycheck live, HackerNoon still editorial"
   },
   "indexing": {
-    "latest": "25 Dec: PakPortalOnline sitemap Success 310 discovered, 11 submitted then quota (qesco-bill par ruka); EGT 82/38 (21/12 snapshot), 0 submitted quota, queue 14; MyBillPak 20/20 indexed; JustWordCount 20/0; Paycheck 30/6, queue empty",
-    "next": "26 Dec focus PakPortalOnline: qesco-bill, tesco-bill, portal hubs, phir institutions sitemap order; EGT queue 14 baqi"
+    "latest": "26 Dec: PakPortalOnline 10 submitted, 23 already indexed skipped, quota at pm-laptop-scheme-status, Pages still processing; EGT 2 submitted (rgpv, srm-university), quota at vit, queue 12, Pages 82/38; JustWordCount/Paycheck queues empty",
+    "next": "27 Dec: PakPortalOnline pm-laptop-scheme-status, phir digiskills onward sitemap order; phir EGT vit onward"
   },
   "runs": [
     [
@@ -71,7 +71,7 @@
     ],
     [
       "09:08",
-      "4-site health check"
+      "5-site health check"
     ],
     [
       "10:00",
@@ -108,7 +108,7 @@
         "0 clicks · 21 imp · pos 59.7"
       ]
     ],
-    "mybill": "25 Dec DISCO-only live: sitemap 20 (homepage + 11 PITC DISCOs + K-Electric + 7 company/legal), 213 routes deleted, 20/20 indexed; peak 13 Dec 29 clicks/1,307 imp, 17-20 Dec 0 clicks; check-ins 27 Dec, 10 Jan",
+    "mybill": "No work anymore (26 Dec order) — owner will delete it; sitemap 20, DISCO-only; peak 13 Dec 29 clicks/1,307 imp, 17-20 Dec 0 clicks; check-ins 27 Dec, 10 Jan. Cloudflare Workers/subdomain must NOT be deleted (PakPortal bill endpoints)",
     "banked": [
       [
         "gcf calculator",
@@ -137,8 +137,12 @@
     ],
     "mail": [
       [
+        "Crozdesk/Revleads",
+        "Paycheck application accepted 26 Dec — magic-link click owed, not counted yet"
+      ],
+      [
         "StartupBase",
-        "Paycheck free queue joined 25 Dec — Pending Review, no badge/payment, not live yet"
+        "Paycheck free queue — Pending Review, no badge/payment, not live yet"
       ],
       [
         "HackerNoon",
@@ -149,10 +153,6 @@
         "Paycheck submission saved — completing needs paid plan from $39, not paid"
       ],
       [
-        "Techbasedirectory",
-        "Paycheck $10 listing offer — not paid"
-      ],
-      [
         "TinyLaunch",
         "JustWordCount launch 18 Jan 2027"
       ]
@@ -160,14 +160,15 @@
     "ebiz": "Pending — secure sign-in card not completed, applications not checked"
   },
   "open": [
-    "Key Finder: key-finder-site repo create + GitHub App select + Pages enable (owner); domain baad mein",
-    "PakPortalOnline: real bill end-to-end CAPTCHA proof, phone speed hard-refresh check, support@ receipt, IndexNow tap, logo push card (owner checks)",
-    "Keyword pace: 14 by 30 Dec ke liye 11 more verified chahiye — 26 Dec fresh families only",
-    "Paycheck backlinks 26 Dec: StartupBlink, FinancesOnline, Crozdesk, GetApp/Software Advice",
+    "PakPortalOnline: real bill retry after CSP+CAPTCHA fixes, phone speed check, support@ receipt, IndexNow tap, GSC homepage Request Indexing (owner checks)",
+    "Keyword pace: 14 by 30 Dec ke liye 10 more verified chahiye; 27 Dec fancy text/mic test/zalgo/runes verify first",
+    "Backlinks 27 Dec: Paycheck Crozdesk click + StartupBlink password (owner), PakPortal LaunchFree/PeerPush/SideProjectors/Medium",
+    "EGT Moodle ChatGPT content return (owner); phir 28 Blackboard one-page/day",
+    "Morse Code Translator: domain (owner), changelog delete card tap jab screen par ho",
+    "Key Finder skipped for now (26 Dec) — no repo/push until owner revives",
+    "MyBillPak deletion owner step — Workers/subdomain delete NAHI karna",
     "Salary Sacrifice domain (owner) — abhi deferred",
-    "MyBillPak real bill check with CAPTCHA (owner)",
     "AdSense publisher ID ads.txt mein (ID aane par)",
-    "Paycheck support@ receipt confirm",
     "eBiz secure sign-in card complete karna (owner)"
   ]
 }
