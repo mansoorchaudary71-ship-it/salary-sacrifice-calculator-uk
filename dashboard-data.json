@@ -1,13 +1,13 @@
 {
-  "date": "28 Dec 2026",
+  "date": "29 Dec 2026",
   "sites": [
     {
       "name": "Easy Grade Tool",
       "url": "https://www.easygradetool.com/",
       "sitemap": "https://www.easygradetool.com/sitemap.xml",
       "pages": 126,
-      "indexed": 82,
-      "notIndexed": 38
+      "indexed": 92,
+      "notIndexed": 28
     },
     {
       "name": "MyBillPak",
@@ -22,16 +22,16 @@
       "url": "https://pakportalonline.com/",
       "sitemap": "https://pakportalonline.com/sitemap.xml",
       "pages": 310,
-      "indexed": "Pending",
-      "notIndexed": "—"
+      "indexed": 258,
+      "notIndexed": 7
     },
     {
       "name": "Paycheck Per State",
       "url": "https://paycheckperstate.com/",
       "sitemap": "https://paycheckperstate.com/sitemap.xml",
       "pages": 33,
-      "indexed": 30,
-      "notIndexed": 6
+      "indexed": 33,
+      "notIndexed": 3
     },
     {
       "name": "JustWordCount",
@@ -40,6 +40,22 @@
       "pages": 20,
       "indexed": 20,
       "notIndexed": 0
+    },
+    {
+      "name": "Use Morse Code",
+      "url": "https://usemorsecode.com/",
+      "sitemap": "https://usemorsecode.com/sitemap.xml",
+      "pages": 17,
+      "indexed": "Pending",
+      "notIndexed": "—"
+    },
+    {
+      "name": "Small Text Generator (preview)",
+      "url": "https://mansoorchaudary71-ship-it.github.io/small-text-generator-site/",
+      "sitemap": "https://mansoorchaudary71-ship-it.github.io/small-text-generator-site/sitemap.xml",
+      "pages": 19,
+      "indexed": "Pending",
+      "notIndexed": "—"
     },
     {
       "name": "Salary Sacrifice UK (preview)",
@@ -51,18 +67,18 @@
     }
   ],
   "keywords": {
-    "verified": 4,
+    "verified": 5,
     "target": 30,
-    "latest": "27 Dec 0 new counted: queued six FAILED (fancy KD72, mic KD60, zalgo, runes, citation KD79, username KD28); small/tiny/gothic text family core-pass, built Ready-for-Domain preview live, mission count still 4/30 recorded; 13:00 word search generator candidate queued 28 Dec",
-    "checkpoint": "14 by 30 Dec (10 more needed in 3 runs 28-30 Dec); gates KD maximum 12, cluster at least 15,000/mo, DR/DA strictly under 20"
+    "latest": "28 Dec 0 new verified; mission corrected 5/30 (Small Text #5). 16 heads screened, 14 killed KD over 16 (word unscrambler KD69, image to text KD69); acreage failed cluster 5.3K under 15K, fantasy town failed lowest DR24. 500K-volume binary/encoding hunt also failed gates (44K at KD16/DR under 20). Today-only Excel 28 Dec, master 409 rows",
+    "checkpoint": "14 by 30 Dec (9 more needed in 2 runs 29-30 Dec); gates KD maximum 16, cluster at least 15,000/mo, DR/DA strictly under 20, CPS at least 0.45"
   },
   "backlinks": {
-    "target": "Paycheck 4/day + PakPortalOnline 4/day; EGT/JustWordCount paused, MyBillPak none",
-    "latest": "27 Dec PakPortalOnline 4/4 (Medium FCA/QTA + F6S live; PeerPush queue 3 Jan; SideProjectors approved/homepage-featured); Paycheck 1/4 shortfall 3 (FinancesOnline submitted, company-email verification requested, not live; Crozdesk click + StartupBlink password owed); AlternativeTo PakPortal very long normal queue, paid priority not taken"
+    "target": "PakPortalOnline 3/day + Use Morse Code 3/day, S-type quality (28 Dec order); Paycheck/EGT/JustWordCount paused, MyBillPak none",
+    "latest": "28 Dec old rotation 3/8 (Paycheck Firsto pending; PakPortal Crunchbase live, Alternative.me pending, Nishan.pk live; LaunchIgniter badge-gated not counted). Evening: Morse DXZone + Curlie pending; PakPortal Launching Next in queue, PitchWall draft unsubmitted. Pendings never resubmit"
   },
   "indexing": {
-    "latest": "27 Dec: PakPortalOnline 7 submitted, 27 already indexed skipped, quota at lda-approval-check, Pages still processing; EGT 3 submitted (vit, contact, disclaimer), quota at blog CGPA-from-SGPA, queue 9, Pages 82/38; JustWordCount 20/0, Paycheck 30/6; health 27 Dec 489/489 URLs 200 (MyBillPak skipped)",
-    "next": "28 Dec: PakPortalOnline lda-approval-check onward sitemap order; phir EGT blog queue 9"
+    "latest": "28 Dec: PakPortalOnline 11 submitted, 63 already indexed skipped, quota at benazir-hari-card-sindh; Pages 258 indexed/7 not (25 Dec data), sitemap Success 310. EGT 92/28, 0 submitted (quota), blog queue 9. JustWordCount 20/0, Paycheck 33/3 redirect. Morse GSC verified, sitemap Success 17. Health 28 Dec 489/489 URLs 200",
+    "next": "29 Dec: PakPortalOnline benazir-hari-card-sindh onward first; Morse + PakPortal homepage Request Indexing; phir EGT blog queue 9 agar quota mile"
   },
   "runs": [
     [
@@ -137,24 +153,20 @@
     ],
     "mail": [
       [
-        "SideProjectors",
-        "PakPortalOnline approved + homepage-featured 27 Dec — do not resubmit"
+        "AlternativeTo",
+        "JustWordCount very long normal queue 28 Dec; paid priority not taken, do not resubmit"
       ],
       [
-        "AlternativeTo",
-        "PakPortalOnline very long normal queue; paid priority not taken"
+        "StartupBase",
+        "Paycheck rejected 28 Dec (no free tools listed); PakPortalOnline free queue vs paid choice pending, none paid"
+      ],
+      [
+        "Launching Next",
+        "PakPortalOnline in queue 28 Dec, paid skip declined"
       ],
       [
         "BetaList",
         "Paycheck $10 credit added, expires 10 Jan 2027; paid listing not acted on"
-      ],
-      [
-        "Google Search Console",
-        "27 Dec: Paycheck redirect-fix validation partly failed; PakPortal new Page with redirect reason"
-      ],
-      [
-        "FinancesOnline",
-        "Paycheck submitted 27 Dec — company-email verification requested, not live"
       ],
       [
         "HackerNoon",
@@ -163,18 +175,23 @@
       [
         "TinyLaunch",
         "JustWordCount launch 18 Jan 2027"
+      ],
+      [
+        "Google Search Console",
+        "Paycheck redirect-fix validation partly failed 27 Dec; PakPortal redirect notice expected (www to canonical), no fix"
       ]
     ],
     "ebiz": "Pending — secure sign-in card not completed, applications not checked"
   },
   "open": [
-    "Domains owner buy: usemorsecode.com + usesmalltext.com (finalised 27 Dec); launch steps phir Muse ke",
-    "PakPortalOnline: real bill retry, phone speed check, support@ receipt, IndexNow tap, GSC homepage Request Indexing (owner checks)",
-    "Keyword pace: 14 by 30 Dec ke liye 10 more verified, 3 runs baqi; 28 Dec word search generator queue first",
-    "Backlinks 28 Dec: Paycheck Firsto logo/cover files, Crozdesk click + StartupBlink password (owner); PakPortal Crunchbase/FindPK/LaunchIgniter/PitchWall",
-    "EGT 28 Dec Blackboard one-page/day; Moodle ChatGPT content return (owner)",
-    "Morse changelog delete card tap jab screen par ho",
-    "Key Finder skipped for now (26 Dec) — no repo/push until owner revives",
+    "usesmalltext.com owner buy karein; launch steps phir Muse ke",
+    "Key Finder real-site push card tap jab screen par ho (preview placeholder nahi hai)",
+    "PakPortalOnline: real bill retry, phone speed check, support@ receipt, IndexNow tap (owner checks)",
+    "Morse: favicon.ico/icons 200 verify + GSC homepage Request Indexing 29 Dec (Muse); changelog delete card tap (owner)",
+    "Keyword pace: 14 by 30 Dec ke liye 9 more verified, 2 runs baqi (29-30 Dec)",
+    "Backlinks 29 Dec: PakPortalOnline 3 + Use Morse Code 3, S-type; Crozdesk click, StartupBlink password, Dev.to connect, Fazier account choice (owner steps)",
+    "EGT one-page/day: Moodle ChatGPT content return (owner), phir Blackboard prompt ready",
+    "NicheFinder exact link (owner) — tab tak not used, har run mein bataya jata hai",
     "MyBillPak deletion owner step — Workers/subdomain delete NAHI karna",
     "Salary Sacrifice domain (owner) — abhi deferred",
     "AdSense publisher ID ads.txt mein (ID aane par)",
