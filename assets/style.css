@@ -469,7 +469,7 @@ table.data,.results-table{border-radius:0}
 /* Homepage Hero 10 */
 .home-hero{position:relative;isolation:isolate;overflow:hidden;background:#0a260e;padding:0 0 44px;border-bottom:0}
 .home-hero::before{content:"";position:absolute;inset:-18px;z-index:-2;
- background:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Senior_couple_at_home_checking_finance_on_credit_card_from_above.jpg/960px-Senior_couple_at_home_checking_finance_on_credit_card_from_above.jpg") center 42%/cover no-repeat;
+ background:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Senior_couple_at_home_checking_finance_on_credit_card_from_above.jpg/960px-Senior_couple_at_home_checking_finance_on_credit_card_from_above.jpg.webp") center 42%/cover no-repeat;
  filter:blur(4px)}
 .home-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(8,34,16,.58)}
 .home-hero header.site{background:rgba(10,38,14,.30)}
@@ -596,3 +596,19 @@ header.site{background:rgba(10,38,14,.22);backdrop-filter:blur(14px) saturate(14
 .contact-icons.on-dark .ci-call{background:#ffffff!important;color:#0d0c22!important}
 .contact-icons.on-dark .ci-call:hover{background:#f3f3f4!important;color:#0d0c22!important}
 @media(prefers-reduced-motion:reduce){.contact-icons a{transition:none}.contact-icons a:hover{transform:none}}
+
+/* Reserve calculator result height so JS render does not shift the page (CLS) */
+form[data-calc] .results{min-height:620px}
+form[data-calc="pension"] .results{min-height:810px}
+form[data-calc="ev"] .results{min-height:710px}
+form[data-calc="nhs"] .results{min-height:815px}
+form[data-calc="cycle"] .results{min-height:415px}
+form[data-calc="childcare"] .results{min-height:340px}
+@media(max-width:640px){
+ form[data-calc] .results{min-height:850px}
+ form[data-calc="pension"] .results{min-height:1140px}
+ form[data-calc="ev"] .results{min-height:1015px}
+ form[data-calc="nhs"] .results{min-height:1100px}
+ form[data-calc="cycle"] .results{min-height:580px}
+ form[data-calc="childcare"] .results{min-height:535px}
+}
