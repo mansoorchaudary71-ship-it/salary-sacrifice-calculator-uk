@@ -1,11 +1,11 @@
 {
-  "date": "30 Dec 2026",
+  "date": "31 Dec 2026",
   "sites": [
     {
       "name": "Easy Grade Tool",
       "url": "https://www.easygradetool.com/",
       "sitemap": "https://www.easygradetool.com/sitemap.xml",
-      "pages": 126,
+      "pages": 127,
       "indexed": 92,
       "notIndexed": 28
     },
@@ -69,16 +69,16 @@
   "keywords": {
     "verified": 5,
     "target": 30,
-    "latest": "29 Dec 0 new verified, mission 5/30. Ahrefs daily limit hit 10:32 PKT, 17:30 run zero searches (no retry). Ghulam Ali list checks passed NONE (Downcloudme killed AdSense risk, gamepad permanently killed, face symmetry candidate only). Night hunt SBMM limit after ~9 seeds, RankSEO ~110 seeds, zero passed gates. 13:00 pre-screen primary DNS/domain/email-auth checkers 158.3K upper bound, candidate only. Master 449 rows, today-only Excel 29 Dec",
-    "checkpoint": "14 by 30 Dec NOT met (9 more needed, 5/30 at checkpoint morning); next 21 by 6 Jan, 28 by 13 Jan, 30 by 15 Jan. Final gates: volume/cluster at least 100,000/mo, KD maximum 15, DR under 20, DA under 20, CPS at least 0.50"
+    "latest": "30 Dec 0 new verified, mission 5/30, checkpoint 14 by 30 Dec MISSED. Ahrefs 9 searches 17:30 + 1 sig 12:00 = 10/10, credits not displayed. Kills: sig cluster 10K KD22-40, chart KD32-72, moon KD68, cursive KD16, steps cluster ~21K, DNS KD42-90. Final grade calculator 314K/KD10 = EGT expansion, never counts. Average calculator 57K/KD10 candidate. Random generator tools candidate only: top-15 cluster 100.8K rounded, head KD13/CPS1.22/lowest top-5 DR6, CPC $0.03 weak, DA uncaptured, manual SERP blocked, Trends owed - not counted, no build. Evening Ghulam screenshots: none passed; SBMM limit hit. Night RankSEO hunt: 58 seeds, no candidate, Chrome disconnected - resume where stopped. Master 482 rows, today-only Excel 30 Dec",
+    "checkpoint": "14 by 30 Dec MISSED (5/30); next 21 by 6 Jan, 28 by 13 Jan, 30 by 15 Jan. Final gates: volume/cluster at least 100,000/mo, KD maximum 15, DR under 20, DA under 20, CPS at least 0.50"
   },
   "backlinks": {
-    "target": "PakPortalOnline 3/day + Use Morse Code 3/day, S-type quality (28 Dec order); Paycheck/EGT/JustWordCount paused, MyBillPak none",
-    "latest": "29 Dec complete 6/6: PakPortal PitchWall submitted/pending, Medium LESCO guide live deep /lesco-bill/, Product Hunt scheduled 30 Dec; Morse Indie Hackers + Peerlist live (Peerlist logo/cover owed), AlternativeTo pending, paid priority declined. Pendings never resubmit"
+    "target": "PakPortalOnline 3/day + Use Morse Code 3/day, S-type quality (28 Dec order); Paycheck/EGT/JustWordCount paused, MyBillPak none. Max 1 backlink per source site/platform for the same one of his sites (30 Dec night order)",
+    "latest": "30 Dec complete 6/6: PakPortal StartupBase pending free queue, Medium IESCO guide live deep /iesco-bill/, SaaS Pirate pending deep /punjab-portal/; Morse F6S live, PeerPush pending free queue #26,540 deep /morse-code-practice/, Medium SOS live deep /sos-in-morse-code/. PakPortal Product Hunt launch live 30 Dec, window to 31 Dec 13:01 PKT, maker first comment already pinned (not duplicated). Badge offers pending bhai decision, none placed. Pendings never resubmit"
   },
   "indexing": {
-    "latest": "29 Dec recheck: PakPortalOnline 3 submitted, 16 already indexed skipped, Sindh queue cleared; Pages 258 indexed/7 not (25 Dec data), sitemap Success 310. EGT 92/28 (25 Dec data), blog queue 9. JustWordCount 20/0, Paycheck 33/3 redirect. Morse sitemap Success 17, homepage indexing owed. Health 29 Dec 489/489 URLs 200 (506/506 incl Morse); Morse favicon/icons 404 verified, fix staged awaiting push tap",
-    "next": "30 Dec 10:00: PakPortalOnline from /kpk-portal/ onward first, phir EGT blog queue 9, Morse homepage agar quota mile"
+    "latest": "30 Dec: PakPortalOnline 5 submitted, next sitemap line 239 /guides/net-metering-apply-lesco/; Pages 258 indexed/7 not (25 Dec GSC data), sitemap 310. EGT 3 submitted then quota hit, 6 blog left; 92/28 (25 Dec data), sitemap now 127 after Late Work Policies live 30 Dec. Morse homepage indexed, impressions since 28 Dec, sitemap 17. JustWordCount 20/20, Paycheck 33/3 redirect. Health 30 Dec 489/489 (+Morse 17/17). GSC 30 Dec night new reasons, URLs unnamed: Morse 'Page with redirect', PakPortal 'Not found (404)' - check in GSC before claiming fix. /institution/sindh-food-authority-complaint/ real 404, never request",
+    "next": "31 Dec 10:00: PakPortalOnline line 239 onward first, phir EGT 6 blog left agar quota mile; Morse/PakPortal GSC redirect/404 URLs check"
   },
   "runs": [
     [
@@ -154,23 +154,23 @@
     "mail": [
       [
         "Product Hunt",
-        "PakPortalOnline launch scheduled 30 Dec; first comment 13:01 PKT"
-      ],
-      [
-        "AlternativeTo",
-        "Morse pending normal queue 29 Dec, paid priority declined; JustWordCount long queue, do not resubmit"
+        "PakPortalOnline launch live 30 Dec, window to 31 Dec 13:01 PKT; maker first comment already pinned"
       ],
       [
         "PeerPush",
-        "PakPortalOnline launch 3 Jan 2027"
-      ],
-      [
-        "Google Search Console",
-        "PakPortalOnline Crawled-not-indexed fix validation running (6 pages); Paycheck redirect validation partly failed"
+        "PakPortal free queue launch ~2 May, ~20 Jan with badge (none placed); Morse free queue #26,540 launch ~12 May, ~20 Jan with badge (none placed) - badge decision pending"
       ],
       [
         "StartupBase",
-        "Paycheck rejected (no free tools listed); PakPortalOnline free queue vs paid choice pending, none paid"
+        "PakPortal in review, then free queue badge sites first, $19 skip not taken; Paycheck rejected, do not resubmit"
+      ],
+      [
+        "AlternativeTo",
+        "Morse very long normal queue, paid priority declined; PakPortal/JustWordCount pending, do not resubmit"
+      ],
+      [
+        "Google Search Console",
+        "PakPortal Crawled-not-indexed fix validating (6 pages); new 30 Dec night: Morse Page with redirect, PakPortal Not found 404, URLs unnamed"
       ],
       [
         "BetaList",
@@ -178,11 +178,11 @@
       ],
       [
         "HackerNoon",
-        "Story submitted 25 Dec, awaiting editorial review — not live"
+        "Paycheck story awaiting editorial review - not live, do not resubmit"
       ],
       [
         "TinyLaunch",
-        "JustWordCount launch 18 Jan 2027"
+        "JustWordCount launch 18 Jan 2027; EGT Uneed 13 Jan 2027 needs 10 upvotes"
       ]
     ],
     "ebiz": "Pending — secure sign-in card not completed, applications not checked"
@@ -191,14 +191,744 @@
     "usesmalltext.com owner buy karein; launch steps phir Muse ke",
     "Key Finder real-site push card tap jab screen par ho (preview placeholder nahi hai)",
     "PakPortalOnline: real bill retry, phone speed check, support@ receipt, IndexNow tap (owner checks)",
-    "Morse: favicon/icons binary push tap + changelog delete card tap (owner); GSC homepage Request Indexing quota par (Muse); Peerlist logo/cover owed",
-    "Keyword checkpoint 14 by 30 Dec NOT met, 5/30; 30 Dec 09:00 SBMM hunt (browser on ho to), 12:00 Ahrefs sirf sig calculator 3 seeds",
-    "Backlinks 30 Dec: PakPortalOnline 3 + Use Morse Code 3, S-type; Crozdesk click, StartupBlink password, Dev.to connect, Fazier account choice (owner steps)",
-    "EGT one-page/day: Moodle + Blackboard live 29 Dec; next pages owner pacing par, one prompt at a time",
-    "NicheFinder exact link (owner) — tab tak not used, har run mein bataya jata hai",
-    "MyBillPak deletion owner step — Workers/subdomain delete NAHI karna",
-    "Salary Sacrifice domain (owner) — abhi deferred",
+    "Morse: changelog delete card tap + Tools dropdown check (owner); Peerlist logo/cover owed (Muse); support forwarding/AdSense, privacy/cookie rewrite owed",
+    "Keyword mission 5/30, checkpoint missed; random generator DA/SERP/Trends + average calculator check owed; desktop Chrome on to resume RankSEO hunt + SBMM re-checks",
+    "Backlinks 31 Dec: PakPortalOnline 3 + Use Morse Code 3, S-type, max 1 per source per site; Crozdesk click, StartupBlink password, Dev.to connect, Fazier account choice (owner steps); badge decision PeerPush/StartupBase pending",
+    "EGT one-page/day: Late Work Policies live 30 Dec; next UC GPA, CSU GPA, Z-score, charts owner pacing par, one prompt at a time",
+    "GSC check owed: Morse redirect + PakPortal 404 affected URLs (30 Dec night mail, URLs unnamed)",
+    "Master Dashboard GSC API authorisation once (owner) - tab tak clicks/impressions Pending",
+    "NicheFinder exact link (owner) - tab tak not used",
+    "MyBillPak deletion owner step - Workers/subdomain delete NAHI karna",
+    "Small Text recompressed WebP card images deploy route owed (binary push limit)",
     "AdSense publisher ID ads.txt mein (ID aane par)",
-    "eBiz secure sign-in card complete karna (owner)"
+    "eBiz secure sign-in card complete karna (owner)",
+    "Paycheck 1 Jan 2027 rollover: rates officially verify, midnight push pre-approved (one-push exception)"
+  ],
+  "crm": {
+    "gsc": {
+      "status": "Pending Authorisation",
+      "step": "Bhai authorise Google Search Console API access once",
+      "clicks": "Pending",
+      "impressions": "Pending",
+      "ctr": "Pending",
+      "position": "Pending"
+    },
+    "healthRule": "Green live + indexed share >=80%; Amber live but indexed share <80% or Pending; Red not live or serious issue; preview/closed labelled separately. >50% Green = right direction.",
+    "opportunities": [
+      "Random generator tools CANDIDATE ONLY: cluster 100.8K rounded, KD13, CPS1.22, lowest top-5 DR6, CPC $0.03 weak - DA/SERP/Trends owed, not counted",
+      "Average calculator 57K/KD10 candidate (expansion check owed)",
+      "Final grade calculator 314K/KD10 = EGT expansion, never counts toward 30",
+      "Resume RankSEO hunt where stopped (58 seeds 30 Dec night, Chrome disconnected) + SBMM re-checks random animal/object, text reverse when Chrome on",
+      "Chart maker / moon / cursive / steps / DNS / sig families KILLED 30 Dec Ahrefs - do not revive on free figures"
+    ],
+    "emailReporting": {
+      "status": "Pending mail route confirmation"
+    }
+  },
+  "offPage": [
+    {
+      "site": "PakPortalOnline",
+      "place": "Indie Hackers",
+      "url": "https://www.indiehackers.com/product/pakportalonline",
+      "target": "/punjab-portal/",
+      "status": "Live",
+      "date": "2026-12-26",
+      "worth": "S-type product listing",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Peerlist",
+      "url": "https://peerlist.io/mansoorbi256/project/pakportalonline",
+      "target": "/iesco-bill/",
+      "status": "Live",
+      "date": "2026-12-26",
+      "worth": "S-type product listing",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "F6S",
+      "url": "https://www.f6s.com/pakportalonline",
+      "target": "/iesco-bill/",
+      "status": "Live",
+      "date": "2026-12-27",
+      "worth": "S-type startup listing",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Crunchbase",
+      "url": "https://www.crunchbase.com/organization/pakportalonline",
+      "target": "/pak-portal/",
+      "status": "Live",
+      "date": "2026-12-28",
+      "worth": "S-type company profile",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Nishan.pk",
+      "url": "https://nishan.pk/?q=PakPortalOnline",
+      "target": "/lesco-bill/",
+      "status": "Live",
+      "date": "2026-12-28",
+      "worth": "PK directory",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Medium FCA/QTA guide",
+      "url": "https://medium.com/@mansoorchaudary71/what-fca-and-qta-mean-on-your-pakistan-electricity-bill-c23662b4e784",
+      "target": "/lesco-bill/",
+      "status": "Live",
+      "date": "2026-12-27",
+      "worth": "Editorial article",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Medium LESCO guide",
+      "url": "https://medium.com/@mansoorchaudary71/how-to-check-your-lesco-bill-online-in-pakistan-reference-number-due-date-and-duplicate-bill-6a2ddc74f722",
+      "target": "/lesco-bill/",
+      "status": "Live",
+      "date": "2026-12-29",
+      "worth": "Editorial article",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Medium IESCO guide",
+      "url": "https://medium.com/@mansoorchaudary71/how-to-check-your-iesco-bill-online-reference-number-duplicate-bill-and-due-date-120291d808e8",
+      "target": "/iesco-bill/",
+      "status": "Live",
+      "date": "2026-12-30",
+      "worth": "Editorial article - no second Medium for this site (30 Dec rule)",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Product Hunt",
+      "url": "https://www.producthunt.com/products/pakportalonline",
+      "target": "/pak-portal/",
+      "status": "Live",
+      "date": "2026-12-30",
+      "worth": "S-type launch, window to 31 Dec 13:01 PKT",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "PitchWall",
+      "url": "https://pitchwall.co/product/pakportalonline-utility-bill-and-service-directory/status",
+      "target": "/",
+      "status": "Pending",
+      "date": "2026-12-29",
+      "worth": "S-type, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "AlternativeTo",
+      "url": "https://alternativeto.net/software/pakportalonline/about/",
+      "target": "/pak-portal/",
+      "status": "Pending",
+      "date": "2026-12-26",
+      "worth": "S-type, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Alternative.me",
+      "url": "https://alternative.me/account/submissions",
+      "target": "/lesco-bill/",
+      "status": "Pending",
+      "date": "2026-12-28",
+      "worth": "Directory, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "PeerPush",
+      "url": "https://peerpush.com/p/pakportalonline",
+      "target": "/punjab-portal/",
+      "status": "Pending",
+      "date": "2026-12-27",
+      "worth": "Free queue ~2 May, ~20 Jan with badge (none placed)",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "SideProjectors",
+      "url": "https://www.sideprojectors.com/submit/done/128842",
+      "target": "/lesco-bill/",
+      "status": "Pending",
+      "date": "2026-12-27",
+      "worth": "Showcase, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "LaunchIgniter",
+      "url": "https://launchigniter.com/product/pakportalonline",
+      "target": "",
+      "status": "Pending",
+      "date": "2026-12-28",
+      "worth": "Pending approval, badge-gated launch, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "StartupBase",
+      "url": "https://startupbase.io/products/pakportalonline",
+      "target": "/iesco-bill/",
+      "status": "Pending",
+      "date": "2026-12-30",
+      "worth": "In review, free queue, badge sites first, $19 skip not taken",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "SaaS Pirate",
+      "url": "https://saaspirate.com/submit-a-deal/",
+      "target": "/punjab-portal/",
+      "status": "Pending",
+      "date": "2026-12-30",
+      "worth": "Submitted, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "Indie Hackers",
+      "url": "https://www.indiehackers.com/product/use-morse-code",
+      "target": "/",
+      "status": "Live",
+      "date": "2026-12-29",
+      "worth": "S-type product listing",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "Peerlist",
+      "url": "https://peerlist.io/mansoorbi256/project/use-morse-code",
+      "target": "/text-to-morse-code/",
+      "status": "Live",
+      "date": "2026-12-29",
+      "worth": "S-type, logo/cover owed",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "F6S",
+      "url": "https://www.f6s.com/use-morse-code",
+      "target": "/morse-code-decoder/",
+      "status": "Live",
+      "date": "2026-12-30",
+      "worth": "S-type startup listing",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "Medium SOS guide",
+      "url": "https://medium.com/@mansoorchaudary71/sos-in-morse-code-what-it-means-and-how-to-send-it-8f1509b43165",
+      "target": "/sos-in-morse-code/",
+      "status": "Live",
+      "date": "2026-12-30",
+      "worth": "Editorial article - no second Medium for this site (30 Dec rule)",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "AlternativeTo",
+      "url": "https://alternativeto.net/my-submissions/",
+      "target": "/morse-code-to-text/",
+      "status": "Pending",
+      "date": "2026-12-29",
+      "worth": "Very long queue, paid priority declined, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "DXZone",
+      "url": "",
+      "target": "/",
+      "status": "Pending",
+      "date": "2026-12-28",
+      "worth": "Directory, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "Curlie",
+      "url": "",
+      "target": "/",
+      "status": "Pending",
+      "date": "2026-12-28",
+      "worth": "Directory, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "PeerPush",
+      "url": "https://peerpush.com/p/use-morse-code",
+      "target": "/morse-code-practice/",
+      "status": "Pending",
+      "date": "2026-12-30",
+      "worth": "Free queue #26,540 ~12 May, ~20 Jan with badge (none placed)",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Indie Hackers",
+      "url": "https://www.indiehackers.com/product/paycheck-per-state",
+      "target": "/paycheck-calculator/",
+      "status": "Live",
+      "date": "2026-12-23",
+      "worth": "S-type",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Peerlist",
+      "url": "https://peerlist.io/mansoorbi256/project/paycheck-per-state",
+      "target": "/paycheck-calculator/",
+      "status": "Live",
+      "date": "2026-12-23",
+      "worth": "S-type",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Crunchbase",
+      "url": "https://www.crunchbase.com/organization/paycheck-per-state",
+      "target": "/paycheck-calculator/",
+      "status": "Live",
+      "date": "2026-12-26",
+      "worth": "S-type",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "F6S",
+      "url": "https://www.f6s.com/paycheck-per-state",
+      "target": "/paycheck-calculator/",
+      "status": "Live",
+      "date": "2026-12-25",
+      "worth": "S-type",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Medium article",
+      "url": "https://medium.com/@mansoorchaudary71/why-the-same-salary-produces-a-different-paycheck-in-every-state-36f9deabe0b4",
+      "target": "/paycheck-calculator/",
+      "status": "Live",
+      "date": "2026-12-22",
+      "worth": "Editorial article",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Pinterest",
+      "url": "https://www.pinterest.com/pin/820499625911443134/",
+      "target": "/paycheck-calculator/",
+      "status": "Live",
+      "date": "2026-12-25",
+      "worth": "Pin, board US Paycheck Salary Tools",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Product Hunt",
+      "url": "",
+      "target": "/paycheck-calculator/",
+      "status": "Live",
+      "date": "2026-12-23",
+      "worth": "Launch live 23 Dec, checked only",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "PeerPush",
+      "url": "https://peerpush.com/p/paycheck-per-state",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-19",
+      "worth": "Free queue, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "SideProjectors",
+      "url": "https://www.sideprojectors.com/submit/done/124246",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-19",
+      "worth": "Under review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "AlternativeTo",
+      "url": "",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-20",
+      "worth": "Normal queue, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Alternative.me",
+      "url": "https://alternative.me/account/submissions",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-21",
+      "worth": "Pending approval, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "RandomSaaS",
+      "url": "https://randomsaas.com/submit/paycheck-per-state/success",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-20",
+      "worth": "Submitted, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "LaunchIgniter",
+      "url": "https://launchigniter.com/product/schedule/paycheck-per-state",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-23",
+      "worth": "Pending approval, badge declined",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "PitchWall",
+      "url": "https://pitchwall.co/product/paycheck-per-state/status",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-23",
+      "worth": "Under review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "SaaS Pirate",
+      "url": "https://saaspirate.com/submit-saas/",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-24",
+      "worth": "Submitted, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "HackerNoon",
+      "url": "https://app.hackernoon.com/writer#submissions",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-25",
+      "worth": "Editorial review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "FinancesOnline",
+      "url": "https://financesonline.com/add-product/",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-27",
+      "worth": "Submitted, company-email verification, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "Firsto",
+      "url": "https://firsto.co/projects/paycheck-per-state/verify",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "2026-12-28",
+      "worth": "Free queue, launch 2027-06-25",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Paycheck Per State",
+      "place": "StartupBase",
+      "url": "",
+      "target": "/paycheck-calculator/",
+      "status": "Pending",
+      "date": "Pending (checked 2026-12-27)",
+      "worth": "Free launch 26 Jan 2027 per ledger, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "TinyLaunch",
+      "url": "",
+      "target": "/grade-calculator/",
+      "status": "Live",
+      "date": "2026-11-30",
+      "worth": "S-type launch",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "LaunchFree",
+      "url": "",
+      "target": "/grade-calculator/",
+      "status": "Live",
+      "date": "2026-12-20",
+      "worth": "Directory",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "Medium article",
+      "url": "https://medium.com/@mansoorchaudary71/how-to-calculate-a-grade-percentage-fairly-with-worked-examples-4c9d5d3584b1",
+      "target": "/grade-calculator/",
+      "status": "Live",
+      "date": "2026-12-22",
+      "worth": "Editorial article",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "SideProjectors",
+      "url": "",
+      "target": "/grade-calculator/",
+      "status": "Pending",
+      "date": "2026-12-19",
+      "worth": "Project 104923 under review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "PeerPush",
+      "url": "https://peerpush.com/p/easy-grade-tool",
+      "target": "/grade-calculator/",
+      "status": "Pending",
+      "date": "2026-12-19",
+      "worth": "Free queue, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "Alternative.me",
+      "url": "https://alternative.me/account/submissions",
+      "target": "/grade-calculator/",
+      "status": "Pending",
+      "date": "2026-12-20",
+      "worth": "Pending approval, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "RandomSaaS",
+      "url": "https://randomsaas.com/easy-grade-tool",
+      "target": "/grade-calculator/",
+      "status": "Pending",
+      "date": "2026-12-20",
+      "worth": "Submitted, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "InsideIIM",
+      "url": "https://insideiim.com/write-a-story",
+      "target": "/grade-calculator/",
+      "status": "Pending",
+      "date": "2026-12-21",
+      "worth": "Article pending review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "AlternativeTo",
+      "url": "",
+      "target": "/grade-calculator/",
+      "status": "Pending",
+      "date": "2026-12-12",
+      "worth": "S-type, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "Launching Next",
+      "url": "",
+      "target": "/grade-calculator/",
+      "status": "Pending",
+      "date": "2026-10 (day Pending)",
+      "worth": "In queue since Oct 2026, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Easy Grade Tool",
+      "place": "Uneed",
+      "url": "",
+      "target": "/grade-calculator/",
+      "status": "Scheduled",
+      "date": "2027-01-13",
+      "worth": "S-type launch, needs 10 upvotes",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "LaunchFree",
+      "url": "https://launchfree.io/listings/justwordcount.html",
+      "target": "/character-counter/",
+      "status": "Live",
+      "date": "2026-12-22",
+      "worth": "Directory dofollow",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "Medium article",
+      "url": "https://medium.com/@mansoorchaudary71/word-count-limits-are-editing-tools-not-just-rules-bfb49fe32cab",
+      "target": "/character-counter/",
+      "status": "Live",
+      "date": "2026-12-22",
+      "worth": "Editorial article",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "PeerPush",
+      "url": "https://peerpush.com/p/just-word-count",
+      "target": "/character-counter/",
+      "status": "Pending",
+      "date": "2026-12-19",
+      "worth": "Free queue, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "SideProjectors",
+      "url": "https://www.sideprojectors.com/submit/done/124249",
+      "target": "/character-counter/",
+      "status": "Pending",
+      "date": "2026-12-19",
+      "worth": "Under review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "AlternativeTo",
+      "url": "https://alternativeto.net/software/justwordcount/",
+      "target": "/character-counter/",
+      "status": "Pending",
+      "date": "2026-12-20",
+      "worth": "Long queue, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "Alternative.me",
+      "url": "https://alternative.me/account/submissions",
+      "target": "/character-counter/",
+      "status": "Pending",
+      "date": "2026-12-21",
+      "worth": "Pending approval, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "Launching Next",
+      "url": "",
+      "target": "/character-counter/",
+      "status": "Pending",
+      "date": "2026-12-08",
+      "worth": "In queue ~4 months, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "JustWordCount",
+      "place": "TinyLaunch",
+      "url": "https://www.tinylaunch.com/dashboard/launches/42754/success",
+      "target": "/character-counter/",
+      "status": "Scheduled",
+      "date": "2027-01-18",
+      "worth": "S-type launch",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "MyBillPak",
+      "place": "Nishan.pk",
+      "url": "https://nishan.pk/",
+      "target": "/",
+      "status": "Live",
+      "date": "2026-12-21",
+      "worth": "PK directory, site closed - no work",
+      "da": "Pending",
+      "dr": "Pending"
+    }
   ]
 }
