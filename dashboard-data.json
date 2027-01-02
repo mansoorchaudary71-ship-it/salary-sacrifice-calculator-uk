@@ -1,13 +1,13 @@
 {
-  "date": "31 Dec 2026",
+  "date": "2 Jan 2027",
   "sites": [
     {
       "name": "Easy Grade Tool",
       "url": "https://www.easygradetool.com/",
       "sitemap": "https://www.easygradetool.com/sitemap.xml",
       "pages": 127,
-      "indexed": 92,
-      "notIndexed": 28
+      "indexed": 96,
+      "notIndexed": 24
     },
     {
       "name": "MyBillPak",
@@ -22,8 +22,8 @@
       "url": "https://pakportalonline.com/",
       "sitemap": "https://pakportalonline.com/sitemap.xml",
       "pages": 310,
-      "indexed": 258,
-      "notIndexed": 7
+      "indexed": 292,
+      "notIndexed": 21
     },
     {
       "name": "Paycheck Per State",
@@ -46,8 +46,8 @@
       "url": "https://usemorsecode.com/",
       "sitemap": "https://usemorsecode.com/sitemap.xml",
       "pages": 17,
-      "indexed": "Pending",
-      "notIndexed": "—"
+      "indexed": 9,
+      "notIndexed": 6
     },
     {
       "name": "Small Text Generator (preview)",
@@ -69,16 +69,16 @@
   "keywords": {
     "verified": 5,
     "target": 30,
-    "latest": "30 Dec 0 new verified, mission 5/30, checkpoint 14 by 30 Dec MISSED. Ahrefs 9 searches 17:30 + 1 sig 12:00 = 10/10, credits not displayed. Kills: sig cluster 10K KD22-40, chart KD32-72, moon KD68, cursive KD16, steps cluster ~21K, DNS KD42-90. Final grade calculator 314K/KD10 = EGT expansion, never counts. Average calculator 57K/KD10 candidate. Random generator tools candidate only: top-15 cluster 100.8K rounded, head KD13/CPS1.22/lowest top-5 DR6, CPC $0.03 weak, DA uncaptured, manual SERP blocked, Trends owed - not counted, no build. Evening Ghulam screenshots: none passed; SBMM limit hit. Night RankSEO hunt: 58 seeds, no candidate, Chrome disconnected - resume where stopped. Master 482 rows, today-only Excel 30 Dec",
+    "latest": "1 Jan 0 new verified, mission 5/30. Ahrefs 10/10 submissions, credits not displayed. Time card calculator CANDIDATE ONLY: KD0, 91K, CPS1.29, CPC $1.40, lowest top-5 DR2/DA10, clean cluster 91K below 100K gate, siblings KD23-31, Trends declining - not counted, no build (Paycheck-adjacency flag). Kills 1 Jan: random word KD32, square footage KD24, gas KD55, mpg KD39. Water intake clean 13.2K, average calculator recheck clean 58K - both below gate. Pre-screen 1 Jan primary time card (165K grouped, weak SERP), backups gas/mpg, water intake, square footage, random word. SBMM/RankSEO not run 1 Jan (desktop Chrome offline; resume RankSEO from 'iq test online'); AnswerThePublic/AlsoAsked/Ahrefs-free blocked. Master 537 rows, today-only Excel 1 Jan (27 rows)",
     "checkpoint": "14 by 30 Dec MISSED (5/30); next 21 by 6 Jan, 28 by 13 Jan, 30 by 15 Jan. Final gates: volume/cluster at least 100,000/mo, KD maximum 15, DR under 20, DA under 20, CPS at least 0.50"
   },
   "backlinks": {
     "target": "PakPortalOnline 3/day + Use Morse Code 3/day, S-type quality (28 Dec order); Paycheck/EGT/JustWordCount paused, MyBillPak none. Max 1 backlink per source site/platform for the same one of his sites (30 Dec night order)",
-    "latest": "30 Dec complete 6/6: PakPortal StartupBase pending free queue, Medium IESCO guide live deep /iesco-bill/, SaaS Pirate pending deep /punjab-portal/; Morse F6S live, PeerPush pending free queue #26,540 deep /morse-code-practice/, Medium SOS live deep /sos-in-morse-code/. PakPortal Product Hunt launch live 30 Dec, window to 31 Dec 13:01 PKT, maker first comment already pinned (not duplicated). Badge offers pending bhai decision, none placed. Pendings never resubmit"
+    "latest": "1 Jan 5/6, shortfall 1 plain (PakPortalOnline 2/3, Use Morse Code 3/3), 1-per-source rule applied, no payment/badge/reciprocal: PakPortal Uneed free waiting line 105422 launch 6 Nov 2027 deep /lesco-bill/, Pinterest pin LIVE deep /iesco-bill/ (Fazier badge-required rejected, nothing submitted); #3 shortfall (Wellfound employee-count not invented, SoftwareSuggest no Pakistan city, SoftwareWorld/Serchen Cloudflare). Morse StartupBase pending deep /morse-code-chart/, SaaS Pirate submitted deep /text-to-morse-code/ but founder proposed $149 paid listing - not a confirmed free listing, do not pay; Alternative.me pending deep /morse-code-decoder/. Drafts not submitted, do not recreate: Morse Product Hunt + HackerNoon (complete 2 Jan with icon-512/og-image); Uneed Morse blocked while PakPortal holds free slot. Earlier pendings stand (PakPortal HackerNoon editorial, FinancesOnline, PitchWall both, PeerPush both, AlternativeTo both; Morse SideProjectors approved live). StartupBase rejected PakPortalOnline 31 Dec - do not resubmit. Badge offers pending bhai decision, none placed"
   },
   "indexing": {
-    "latest": "30 Dec: PakPortalOnline 5 submitted, next sitemap line 239 /guides/net-metering-apply-lesco/; Pages 258 indexed/7 not (25 Dec GSC data), sitemap 310. EGT 3 submitted then quota hit, 6 blog left; 92/28 (25 Dec data), sitemap now 127 after Late Work Policies live 30 Dec. Morse homepage indexed, impressions since 28 Dec, sitemap 17. JustWordCount 20/20, Paycheck 33/3 redirect. Health 30 Dec 489/489 (+Morse 17/17). GSC 30 Dec night new reasons, URLs unnamed: Morse 'Page with redirect', PakPortal 'Not found (404)' - check in GSC before claiming fix. /institution/sindh-food-authority-complaint/ real 404, never request",
-    "next": "31 Dec 10:00: PakPortalOnline line 239 onward first, phir EGT 6 blog left agar quota mile; Morse/PakPortal GSC redirect/404 URLs check"
+    "latest": "1 Jan (GSC Pages data to 28 Dec): PakPortalOnline sitemap Success 310, Pages 292 indexed/21 not, manual 310-URL queue cleared 31 Dec; 15 of 18 drilldown URLs now indexed/skipped, 0 submitted (3 remaining already requested; eobi-pension-check + prize-bond-draw-search Soft 404 in GSC but live 200), no quota. EGT 96/24, sitemap 127, 11 fresh URLs submitted confirmed, quota hit at /editorial-policy/, 9-URL queue to 2 Jan. Morse 9/6 (1 Redirect = http://usemorsecode.com/), 4 of 5 Crawled now indexed, /text-to-morse/ old 404 row (correct slug /text-to-morse-code/). JustWordCount 20/0, Paycheck 33/3 redirect. Health 1 Jan 507/507 incl. Morse, sitemaps EGT 127 / PakPortal 310 / Morse 17 / JWC 20 / Paycheck 33. /institution/sindh-food-authority-complaint/ real 404 - never request",
+    "next": "2 Jan 10:00: EGT 9-URL queue first (editorial-policy first) until quota, PakPortal 3 pending check only, Morse fresh only - no resubmit of pendings"
   },
   "runs": [
     [
@@ -153,32 +153,40 @@
     ],
     "mail": [
       [
-        "Product Hunt",
-        "PakPortalOnline launch live 30 Dec, window to 31 Dec 13:01 PKT; maker first comment already pinned"
+        "TenderPulse Pakistan",
+        "Preview live, dashboard is homepage, Charcoal & Champagne Gold design live 1 Jan night (main 046983a); SRS tranches built, 102 real EPADS tenders in Supabase auto-published, user-visible after deferred Hostinger deploy; final pricing/payment/domain owed"
       ],
       [
-        "PeerPush",
-        "PakPortal free queue launch ~2 May, ~20 Jan with badge (none placed); Morse free queue #26,540 launch ~12 May, ~20 Jan with badge (none placed) - badge decision pending"
+        "SaaS Pirate",
+        "Morse submission 1 Jan: founder proposed $149 paid listing - not paid, not a confirmed free listing; free replacement owed if no free listing appears"
+      ],
+      [
+        "Product Hunt",
+        "PakPortalOnline window ended 31 Dec 13:01 PKT, outcome unknown - do not assume share/upvotes"
+      ],
+      [
+        "SideProjectors",
+        "Use Morse Code approved live 31 Dec https://www.sideprojectors.com/project/131428/use-morse-code - do not resubmit"
       ],
       [
         "StartupBase",
-        "PakPortal in review, then free queue badge sites first, $19 skip not taken; Paycheck rejected, do not resubmit"
+        "PakPortalOnline REJECTED 31 Dec (no free tools/services); Paycheck also rejected - do not resubmit either"
       ],
       [
-        "AlternativeTo",
-        "Morse very long normal queue, paid priority declined; PakPortal/JustWordCount pending, do not resubmit"
+        "PeerPush",
+        "PakPortal free queue ~2 May, ~20 Jan with badge (none placed); Morse ~12 May, ~20 Jan with badge (none placed) - badge decision pending"
       ],
       [
         "Google Search Console",
-        "PakPortal Crawled-not-indexed fix validating (6 pages); new 30 Dec night: Morse Page with redirect, PakPortal Not found 404, URLs unnamed"
+        "Validating Morse 'Crawled-not-indexed' (5) and PakPortal 'Discovered-not-indexed' (12) fixes per 31 Dec mail"
+      ],
+      [
+        "Paycheck Per State",
+        "2027 rollover staged + QA pass 1 Jan but push card timed out twice - live still 2026, one tap on fresh card publishes"
       ],
       [
         "BetaList",
         "Paycheck credit expires 10 Jan 2027; paid listing not acted on"
-      ],
-      [
-        "HackerNoon",
-        "Paycheck story awaiting editorial review - not live, do not resubmit"
       ],
       [
         "TinyLaunch",
@@ -188,21 +196,22 @@
     "ebiz": "Pending — secure sign-in card not completed, applications not checked"
   },
   "open": [
+    "Paycheck 2027 rollover push tap (fresh card) - live abhi 2026 hai",
+    "Command Center 1 Jan dashboard update staged, push attempts failed - 2 Jan update ke saath publish hoga, tap owed agar card aaye",
+    "TenderPulse: final pricing/payment details/domain (hosting later Hostinger), Resend sending domain, WhatsApp template, gateway merchant credentials, newspaper permission, ADMIN_EMAIL/env, MFA enrolment",
     "usesmalltext.com owner buy karein; launch steps phir Muse ke",
-    "Key Finder real-site push card tap jab screen par ho (preview placeholder nahi hai)",
-    "PakPortalOnline: real bill retry, phone speed check, support@ receipt, IndexNow tap (owner checks)",
+    "Key Finder push card tap jab screen par ho (preview placeholder nahi hai), phir preview verify",
+    "PakPortalOnline: real bill retry, phone speed check, IndexNow tap (owner checks)",
     "Morse: changelog delete card tap + Tools dropdown check (owner); Peerlist logo/cover owed (Muse); support forwarding/AdSense, privacy/cookie rewrite owed",
-    "Keyword mission 5/30, checkpoint missed; random generator DA/SERP/Trends + average calculator check owed; desktop Chrome on to resume RankSEO hunt + SBMM re-checks",
-    "Backlinks 31 Dec: PakPortalOnline 3 + Use Morse Code 3, S-type, max 1 per source per site; Crozdesk click, StartupBlink password, Dev.to connect, Fazier account choice (owner steps); badge decision PeerPush/StartupBase pending",
-    "EGT one-page/day: Late Work Policies live 30 Dec; next UC GPA, CSU GPA, Z-score, charts owner pacing par, one prompt at a time",
-    "GSC check owed: Morse redirect + PakPortal 404 affected URLs (30 Dec night mail, URLs unnamed)",
+    "Keyword mission 5/30; time card/random generator/average calculator candidates below gates - completion owed, koi build nahi; desktop Chrome on to resume RankSEO from 'iq test online' + SBMM re-checks",
+    "Backlinks 2 Jan: PakPortalOnline 3 + Use Morse Code 3, S-type, max 1 per source per site; Morse Product Hunt/HackerNoon drafts complete karna; PakPortal SoftwareWorld/Serchen retry; Crozdesk/StartupBlink/Dev.to/Fazier owner steps; badge decision pending",
+    "EGT one-page/day owner pacing par, one prompt at a time (next UC GPA, CSU GPA, Z-score, charts)",
     "Master Dashboard GSC API authorisation once (owner) - tab tak clicks/impressions Pending",
     "NicheFinder exact link (owner) - tab tak not used",
     "MyBillPak deletion owner step - Workers/subdomain delete NAHI karna",
-    "Small Text recompressed WebP card images deploy route owed (binary push limit)",
+    "Small Text recompressed WebP card images deploy owed (Muse)",
     "AdSense publisher ID ads.txt mein (ID aane par)",
-    "eBiz secure sign-in card complete karna (owner)",
-    "Paycheck 1 Jan 2027 rollover: rates officially verify, midnight push pre-approved (one-push exception)"
+    "eBiz secure sign-in card complete karna (owner)"
   ],
   "crm": {
     "gsc": {
@@ -215,11 +224,12 @@
     },
     "healthRule": "Green live + indexed share >=80%; Amber live but indexed share <80% or Pending; Red not live or serious issue; preview/closed labelled separately. >50% Green = right direction.",
     "opportunities": [
-      "Random generator tools CANDIDATE ONLY: cluster 100.8K rounded, KD13, CPS1.22, lowest top-5 DR6, CPC $0.03 weak - DA/SERP/Trends owed, not counted",
-      "Average calculator 57K/KD10 candidate (expansion check owed)",
-      "Final grade calculator 314K/KD10 = EGT expansion, never counts toward 30",
-      "Resume RankSEO hunt where stopped (58 seeds 30 Dec night, Chrome disconnected) + SBMM re-checks random animal/object, text reverse when Chrome on",
-      "Chart maker / moon / cursive / steps / DNS / sig families KILLED 30 Dec Ahrefs - do not revive on free figures"
+      "Time card calculator CANDIDATE ONLY: KD0, 91K, CPS1.29, CPC $1.40, lowest DR2/DA10, clean cluster 91K below 100K gate, Trends declining - not counted, no build",
+      "Average calculator CANDIDATE ONLY: clean cluster 58K recheck 1 Jan, below 100K gate - not counted",
+      "Random generator CANDIDATE ONLY: DA17 captured, manual SERP/Trends declining - not counted",
+      "Resume RankSEO from 'iq test online' + SBMM re-checks when desktop Chrome on; SBMM/RankSEO not run 1 Jan (Chrome offline)",
+      "random word KD32 / square footage KD24 / gas KD55 / mpg KD39 KILLED 1 Jan - do not revive on free figures",
+      "Final grade calculator = EGT expansion, never counts toward 30"
     ],
     "emailReporting": {
       "status": "Pending mail route confirmation"
@@ -321,7 +331,7 @@
       "target": "/pak-portal/",
       "status": "Live",
       "date": "2026-12-30",
-      "worth": "S-type launch, window to 31 Dec 13:01 PKT",
+      "worth": "S-type launch, window ended 31 Dec 13:01 PKT, outcome unknown",
       "da": "Pending",
       "dr": "Pending"
     },
@@ -388,17 +398,6 @@
       "status": "Pending",
       "date": "2026-12-28",
       "worth": "Pending approval, badge-gated launch, do not resubmit",
-      "da": "Pending",
-      "dr": "Pending"
-    },
-    {
-      "site": "PakPortalOnline",
-      "place": "StartupBase",
-      "url": "https://startupbase.io/products/pakportalonline",
-      "target": "/iesco-bill/",
-      "status": "Pending",
-      "date": "2026-12-30",
-      "worth": "In review, free queue, badge sites first, $19 skip not taken",
       "da": "Pending",
       "dr": "Pending"
     },
@@ -700,17 +699,6 @@
       "dr": "Pending"
     },
     {
-      "site": "Paycheck Per State",
-      "place": "StartupBase",
-      "url": "",
-      "target": "/paycheck-calculator/",
-      "status": "Pending",
-      "date": "Pending (checked 2026-12-27)",
-      "worth": "Free launch 26 Jan 2027 per ledger, do not resubmit",
-      "da": "Pending",
-      "dr": "Pending"
-    },
-    {
       "site": "Easy Grade Tool",
       "place": "TinyLaunch",
       "url": "",
@@ -927,6 +915,116 @@
       "status": "Live",
       "date": "2026-12-21",
       "worth": "PK directory, site closed - no work",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "HackerNoon",
+      "url": "https://app.hackernoon.com/writer#submissions",
+      "target": "/pak-portal/",
+      "status": "Pending",
+      "date": "2026-12-31",
+      "worth": "Editorial review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "FinancesOnline",
+      "url": "https://financesonline.com/add-product/",
+      "target": "/pak-portal/",
+      "status": "Pending",
+      "date": "2026-12-31",
+      "worth": "Submitted pending review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "Crunchbase",
+      "url": "https://www.crunchbase.com/organization/use-morse-code",
+      "target": "/morse-code-chart/",
+      "status": "Live",
+      "date": "2026-12-31",
+      "worth": "S-type company profile",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "PitchWall",
+      "url": "https://pitchwall.co/product/use-morse-code/status",
+      "target": "/morse-code-to-text/",
+      "status": "Pending",
+      "date": "2026-12-31",
+      "worth": "Under review, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "SideProjectors",
+      "url": "https://www.sideprojectors.com/project/131428/use-morse-code",
+      "target": "/sos-in-morse-code/",
+      "status": "Live",
+      "date": "2026-12-31",
+      "worth": "Approved live 31 Dec, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Uneed",
+      "url": "https://www.uneed.best/edit/waiting-line/105422",
+      "target": "/lesco-bill/",
+      "status": "Scheduled",
+      "date": "2027-11-06",
+      "worth": "Free waiting line 105422, launch 6 Nov 2027, paid fast-track declined",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "PakPortalOnline",
+      "place": "Pinterest",
+      "url": "https://www.pinterest.com/pin/820499625911563806/",
+      "target": "/iesco-bill/",
+      "status": "Live",
+      "date": "2027-01-01",
+      "worth": "Pin live, board Pakistan Utility Bills Government Services",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "StartupBase",
+      "url": "https://startupbase.io/products/morse-code-translator-5",
+      "target": "/morse-code-chart/",
+      "status": "Pending",
+      "date": "2027-01-01",
+      "worth": "Pending review, badge optional not added, do not resubmit",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "SaaS Pirate",
+      "url": "https://saaspirate.com/submit-a-deal/",
+      "target": "/text-to-morse-code/",
+      "status": "Pending",
+      "date": "2027-01-01",
+      "worth": "Submitted; founder proposed $149 paid listing - NOT confirmed free, do not pay",
+      "da": "Pending",
+      "dr": "Pending"
+    },
+    {
+      "site": "Use Morse Code",
+      "place": "Alternative.me",
+      "url": "https://alternative.me/account/submissions",
+      "target": "/morse-code-decoder/",
+      "status": "Pending",
+      "date": "2027-01-01",
+      "worth": "Pending approval, do not resubmit",
       "da": "Pending",
       "dr": "Pending"
     }
